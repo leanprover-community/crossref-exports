@@ -1,4 +1,4 @@
-{"generated": "2026-12-10T15:22:13Z",
+{"generated": "2026-12-10T16:00:03Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -94,7 +94,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.AdicCompletion.Completeness",
-   "line": 179,
+   "line": 178,
    "decl": "AdicCompletion.isAdicComplete"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05GG",
@@ -102,7 +102,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.RingTheory.AdicCompletion.Completeness",
-   "line": 149,
+   "line": 148,
    "decl": "AdicCompletion.pow_smul_top_eq_ker_eval"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FX",
@@ -288,7 +288,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 561,
+   "line": 563,
    "decl": "Algebra.H1Cotangent.exact_liftBaseChange_map_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -296,7 +296,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 546,
+   "line": 548,
    "decl": "Algebra.H1Cotangent.exact_map_δ"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -304,7 +304,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 554,
+   "line": 556,
    "decl": "Algebra.H1Cotangent.exact_δ_mapBaseChange"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HV",
@@ -829,7 +829,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified",
-   "line": 191,
+   "line": 193,
    "decl": "AlgebraicGeometry.FormallyUnramified.hom_ext"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04XV",
@@ -837,7 +837,7 @@
      "db": "stacks",
      "comment": "(1) <=> (2)"}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 394,
+   "line": 395,
    "decl": "AlgebraicGeometry.IsClosedImmersion.iff_isProper_and_mono"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02LS",
@@ -845,7 +845,7 @@
      "db": "stacks",
      "comment": "(1) <=> (3)"}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 383,
+   "line": 384,
    "decl": "AlgebraicGeometry.IsFinite.iff_isProper_and_locallyQuasiFinite"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KJ",
@@ -877,7 +877,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 331,
+   "line": 333,
    "decl": "AlgebraicGeometry.IsProper.eq_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01W6",
@@ -893,7 +893,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 342,
+   "line": 344,
    "decl": "AlgebraicGeometry.IsProper.of_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01L0",
@@ -901,7 +901,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 247,
+   "line": 249,
    "decl": "AlgebraicGeometry.IsSeparated.of_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KZ",
@@ -909,7 +909,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 275,
+   "line": 277,
    "decl": "AlgebraicGeometry.IsSeparated.valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00FB",
@@ -933,7 +933,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper",
-   "line": 322,
+   "line": 326,
    "decl": "AlgebraicGeometry.Proj.valuativeCriterion_existence"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01MF",
@@ -941,7 +941,7 @@
      "db": "stacks",
      "comment": "algebraic part"}],
    "module": "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper",
-   "line": 206,
+   "line": 210,
    "decl": "AlgebraicGeometry.Proj.valuativeCriterion_existence_aux"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/022B",
@@ -1015,7 +1015,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.RelativeGluing",
-   "line": 73,
+   "line": 75,
    "decl": "AlgebraicGeometry.Scheme.Cover.RelativeGluingData"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01LH",
@@ -1023,7 +1023,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.RelativeGluing",
-   "line": 101,
+   "line": 103,
    "decl": "AlgebraicGeometry.Scheme.Cover.RelativeGluingData.glued"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01TB",
@@ -1040,7 +1040,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 206,
+   "line": 207,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.exists_isIso_morphismRestrict_toNormalization"},
   {"refs":
@@ -1281,7 +1281,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 232,
+   "line": 234,
    "decl": "AlgebraicGeometry.UniversallyClosed.eq_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01W6",
@@ -1297,7 +1297,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 238,
+   "line": 240,
    "decl": "AlgebraicGeometry.UniversallyClosed.of_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01UA",
@@ -1313,7 +1313,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 218,
+   "line": 220,
    "decl": "AlgebraicGeometry.ValuativeCriterion.Existence.eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KE",
@@ -1321,7 +1321,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 116,
+   "line": 118,
    "decl": "AlgebraicGeometry.ValuativeCriterion.Existence.specializingMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/094P",
@@ -1398,7 +1398,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 425,
+   "line": 426,
    "decl":
    "AlgebraicGeometry.exists_finite_imageι_comp_morphismRestrict_of_finite_image_preimage"},
   {"refs":
@@ -1415,7 +1415,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 407,
+   "line": 408,
    "decl":
    "AlgebraicGeometry.exists_isFinite_morphismRestrict_of_finite_preimage_singleton"},
   {"refs":
@@ -1579,7 +1579,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.SpreadingOut",
-   "line": 334,
+   "line": 343,
    "decl": "AlgebraicGeometry.spread_out_of_isGermInjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BX6",
@@ -1587,7 +1587,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.SpreadingOut",
-   "line": 201,
+   "line": 204,
    "decl": "AlgebraicGeometry.spread_out_unique_of_isGermInjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01S4",
@@ -1603,7 +1603,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.AlgebraicIndependent.Defs",
-   "line": 51,
+   "line": 49,
    "decl": "AlgebraicIndependent"},
   {"refs":
    [{"url": "https://oeis.org/A001221",
@@ -1808,7 +1808,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Adjunction.Basic",
-   "line": 111,
+   "line": 113,
    "decl": "CategoryTheory.Adjunction"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0DV0",
@@ -1816,7 +1816,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Adjunction.Basic",
-   "line": 563,
+   "line": 565,
    "decl": "CategoryTheory.Adjunction.comp"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0038",
@@ -1860,7 +1860,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 235,
+   "line": 242,
    "decl": "CategoryTheory.Category"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001M",
@@ -1884,7 +1884,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 317,
+   "line": 324,
    "decl": "CategoryTheory.Epi"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2032,7 +2032,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Final",
-   "line": 94,
+   "line": 95,
    "decl": "CategoryTheory.Functor.Final"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04E7",
@@ -2040,7 +2040,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Final",
-   "line": 337,
+   "line": 338,
    "decl": "CategoryTheory.Functor.Final.colimitIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001C",
@@ -2056,7 +2056,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Final",
-   "line": 683,
+   "line": 684,
    "decl": "CategoryTheory.Functor.Initial.limitIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001Q",
@@ -2245,7 +2245,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Triangulated",
-   "line": 299,
+   "line": 303,
    "decl": "CategoryTheory.IsTriangulated"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0017",
@@ -2265,7 +2265,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic",
-   "line": 83,
+   "line": 84,
    "decl": "CategoryTheory.Limits.CategoricalPullback"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04AP",
@@ -2370,7 +2370,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 324,
+   "line": 331,
    "decl": "CategoryTheory.Mono"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FFK",
@@ -2391,7 +2391,7 @@
      "comment":
      "The stacks project lemma is for the special case of ind-étale ring homomorphisms."}],
    "module": "Mathlib.CategoryTheory.MorphismProperty.Ind",
-   "line": 185,
+   "line": 186,
    "decl":
    "CategoryTheory.MorphismProperty.IsStableUnderComposition.ind_of_preIndSpreads"},
   {"refs":
@@ -2665,7 +2665,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Pretriangulated",
-   "line": 67,
+   "line": 68,
    "decl": "CategoryTheory.Pretriangulated"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0144",
@@ -2689,7 +2689,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Pretriangulated",
-   "line": 122,
+   "line": 123,
    "decl": "CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₁₂"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0146",
@@ -2697,7 +2697,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Pretriangulated",
-   "line": 135,
+   "line": 136,
    "decl": "CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₂₃"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0146",
@@ -2705,7 +2705,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Pretriangulated",
-   "line": 146,
+   "line": 147,
    "decl": "CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₃₁"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0149",
@@ -2731,7 +2731,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Pretriangulated",
-   "line": 493,
+   "line": 494,
    "decl": "CategoryTheory.Pretriangulated.isIso₁_of_isIso₂₃"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/014A",
@@ -2739,7 +2739,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Pretriangulated",
-   "line": 448,
+   "line": 449,
    "decl": "CategoryTheory.Pretriangulated.isIso₂_of_isIso₁₃"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/014A",
@@ -2747,7 +2747,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Pretriangulated",
-   "line": 484,
+   "line": 485,
    "decl": "CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/026F",
@@ -2845,7 +2845,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Triangulated",
-   "line": 70,
+   "line": 72,
    "decl": "CategoryTheory.Triangulated.Octahedron"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001P",
@@ -2990,7 +2990,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.CliffordAlgebra.Basic",
-   "line": 71,
+   "line": 73,
    "decl": "CliffordAlgebra"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q181296",
@@ -3022,7 +3022,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Defs.Filter",
-   "line": 297,
+   "line": 296,
    "decl": "CompactSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q848569",
@@ -3760,7 +3760,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1223,
+   "line": 1216,
    "decl": "Ideal.minimalPrimes.equivIrreducibleComponents"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q193878",
@@ -4519,7 +4519,7 @@
      "db": "stacks",
      "comment": "(4)"}],
    "module": "Mathlib.RingTheory.AlgebraicIndependent.Defs",
-   "line": 170,
+   "line": 168,
    "decl": "IsTranscendenceBasis"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030F",
@@ -4688,7 +4688,7 @@
      "comment":
      "See also `PrimeSpectrum.discreteTopology_iff_finite_isMaximal_and_sInf_le_nilradical`."}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 756,
+   "line": 749,
    "decl": "MaximalSpectrum.toPiLocalizationEquiv"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q516776",
@@ -4784,7 +4784,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Basis.Defs",
-   "line": 86,
+   "line": 84,
    "decl": "Module.Basis"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q752487",
@@ -4948,7 +4948,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Module.Projective",
-   "line": 65,
+   "line": 64,
    "decl": "Module.Projective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0310",
@@ -5220,7 +5220,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.Enumerative.Bell",
-   "line": 196,
+   "line": 195,
    "decl": "Nat.bell"},
   {"refs":
    [{"url": "https://oeis.org/A000984",
@@ -5304,7 +5304,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Data.Nat.MaxPrimeFac",
-   "line": 42,
+   "line": 43,
    "decl": "Nat.maxPrimeFac"},
   {"refs":
    [{"url": "https://oeis.org/A020639",
@@ -5468,7 +5468,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.SetTheory.Ordinal.Basic",
-   "line": 103,
+   "line": 102,
    "decl": "Ordinal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05N3",
@@ -5637,7 +5637,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1365,
+   "line": 1358,
    "decl": "PrimeSpectrum.basicOpen_eq_zeroLocus_of_isIdempotentElem"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00FL",
@@ -5645,7 +5645,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 932,
+   "line": 925,
    "decl": "PrimeSpectrum.denseRange_comap_iff_minimalPrimes"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00EE",
@@ -5653,7 +5653,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1068,
+   "line": 1061,
    "decl": "PrimeSpectrum.existsUnique_idempotent_basicOpen_eq_of_isClopen"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00F8",
@@ -5678,7 +5678,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 861,
+   "line": 854,
    "decl": "PrimeSpectrum.isClosed_range_of_stableUnderSpecialization"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BR8",
@@ -5702,7 +5702,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1395,
+   "line": 1388,
    "decl": "PrimeSpectrum.isIdempotentElemEquivClopens"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/037G",
@@ -5736,7 +5736,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 869,
+   "line": 862,
    "decl": "PrimeSpectrum.stableUnderSpecialization_range_iff"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00EC",
@@ -5744,7 +5744,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1371,
+   "line": 1364,
    "decl": "PrimeSpectrum.zeroLocus_eq_basicOpen_of_isIdempotentElem"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q386228",
@@ -6106,7 +6106,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 90,
+   "line": 89,
    "decl": "SimpleGraph"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1060343",
@@ -6130,7 +6130,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 322,
+   "line": 321,
    "decl": "SimpleGraph.completeGraph"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/08YG",
@@ -6616,7 +6616,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Idempotents",
-   "line": 375,
+   "line": 376,
    "decl": "existsUnique_isIdempotentElem_eq_of_ker_isNilpotent"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1816967",
@@ -6731,7 +6731,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
-   "line": 131,
+   "line": 128,
    "decl": "exists_ratio_deriv_eq_ratio_slope"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GH",
@@ -7022,7 +7022,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1239,
+   "line": 1232,
    "decl": "minimalPrimes.equivIrreducibleComponents"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GM",
@@ -7038,7 +7038,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Defs.Filter",
-   "line": 127,
+   "line": 126,
    "decl": "nhds"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BMG",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "03e1264c3c38a09ff6c139d01965aefa40350717"}
+ "commit": "bee0e5c799a4db0c67fc606dd6253f864f7a8bbc"}
