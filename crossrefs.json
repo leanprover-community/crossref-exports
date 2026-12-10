@@ -1,4 +1,4 @@
-{"generated": "2026-12-10T16:00:03Z",
+{"generated": "2026-12-10T19:37:35Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -998,7 +998,7 @@
      "comment":
      "(1), for arbitrary schemes and in the equivalent form of having\nisomorphic dense opens."}],
    "module": "Mathlib.AlgebraicGeometry.Birational.Birational",
-   "line": 198,
+   "line": 194,
    "decl": "AlgebraicGeometry.Scheme.Birational"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0A20",
@@ -1007,7 +1007,7 @@
      "comment":
      "(2), for arbitrary schemes and in the equivalent form of\nhaving isomorphic dense opens."}],
    "module": "Mathlib.AlgebraicGeometry.Birational.Birational",
-   "line": 222,
+   "line": 218,
    "decl": "AlgebraicGeometry.Scheme.BirationalOver"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01LH",
@@ -1163,7 +1163,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.AlgebraicGeometry.Birational.RationalMap",
-   "line": 274,
+   "line": 258,
    "decl": "AlgebraicGeometry.Scheme.PartialMap.equiv"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/098K",
@@ -1179,7 +1179,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.AlgebraicGeometry.Birational.RationalMap",
-   "line": 409,
+   "line": 383,
    "decl": "AlgebraicGeometry.Scheme.RationalMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0A1Z",
@@ -1187,7 +1187,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Birational.Dominant",
-   "line": 72,
+   "line": 70,
    "decl": "AlgebraicGeometry.Scheme.RationalMap.IsDominant"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01RS",
@@ -1195,7 +1195,7 @@
      "db": "stacks",
      "comment": "(3)"}],
    "module": "Mathlib.AlgebraicGeometry.Birational.RationalMap",
-   "line": 427,
+   "line": 401,
    "decl": "AlgebraicGeometry.Scheme.RationalMap.IsOver"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0A1X",
@@ -1203,7 +1203,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Birational.RationalMap",
-   "line": 605,
+   "line": 569,
    "decl": "AlgebraicGeometry.Scheme.RationalMap.domain"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0A1Y",
@@ -1211,7 +1211,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.AlgebraicGeometry.Birational.RationalMap",
-   "line": 639,
+   "line": 603,
    "decl": "AlgebraicGeometry.Scheme.RationalMap.toPartialMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01ZC",
@@ -1256,7 +1256,7 @@
      "db": "stacks",
      "comment": "last part"}],
    "module": "Mathlib.AlgebraicGeometry.Birational.RationalMap",
-   "line": 683,
+   "line": 645,
    "decl":
    "AlgebraicGeometry.Scheme.instIsOverToPartialMapOfIsSeparatedOfIsOver"},
   {"refs":
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "bee0e5c799a4db0c67fc606dd6253f864f7a8bbc"}
+ "commit": "e1929263c3497ee45b7c0ea3b78ece0630a2a0d8"}
