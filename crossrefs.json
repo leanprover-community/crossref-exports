@@ -1,4 +1,4 @@
-{"generated": "2026-12-10T14:31:48Z",
+{"generated": "2026-12-10T15:22:13Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6,7 +6,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Action.Defs",
-   "line": 117,
+   "line": 121,
    "decl": "AddAction"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1330377",
@@ -22,7 +22,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Defs",
-   "line": 111,
+   "line": 113,
    "decl": "AddCommGroup"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q83478",
@@ -30,7 +30,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Defs",
-   "line": 44,
+   "line": 46,
    "decl": "AddGroup"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q759832",
@@ -54,7 +54,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Hom.Defs",
-   "line": 145,
+   "line": 149,
    "decl": "AddMonoidHom"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q466109",
@@ -126,7 +126,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
-   "line": 918,
+   "line": 922,
    "decl": "AffineSubspace.Parallel"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HR",
@@ -134,7 +134,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Algebra.Equiv",
-   "line": 722,
+   "line": 727,
    "decl": "AlgEquiv.aut"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BME",
@@ -232,7 +232,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Unramified.Basic",
-   "line": 55,
+   "line": 56,
    "decl": "Algebra.FormallyUnramified"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UW",
@@ -344,7 +344,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Ideal.HasGoingUp",
-   "line": 37,
+   "line": 38,
    "decl": "Algebra.HasGoingUp"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HW",
@@ -352,7 +352,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.RingTheory.Ideal.HasGoingUp",
-   "line": 97,
+   "line": 98,
    "decl": "Algebra.HasGoingUp.iff_specializingMap_primeSpectrumComap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00GU",
@@ -360,7 +360,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.HasGoingUp",
-   "line": 128,
+   "line": 129,
    "decl": "Algebra.HasGoingUp.of_isIntegral"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HX",
@@ -368,7 +368,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.HasGoingUp",
-   "line": 117,
+   "line": 118,
    "decl": "Algebra.HasGoingUp.trans"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GC",
@@ -456,7 +456,7 @@
      "db": "stacks",
      "comment": "third part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 557,
+   "line": 559,
    "decl": "Algebra.IsSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HB",
@@ -529,7 +529,7 @@
      "comment":
      "In the stacks project, the definition of smooth is completely different, and tag\n<https://stacks.math.columbia.edu/tag/00TN> proves that their definition is equivalent to this."}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 537,
+   "line": 539,
    "decl": "Algebra.Smooth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00TP",
@@ -578,7 +578,7 @@
      "comment":
      "Note that the Stacks project has a different definition of unramified, and tag\n<https://stacks.math.columbia.edu/tag/00UU> shows that their definition is the same as this one."}],
    "module": "Mathlib.RingTheory.Unramified.Basic",
-   "line": 355,
+   "line": 358,
    "decl": "Algebra.Unramified"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/092B",
@@ -618,7 +618,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 666,
+   "line": 668,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q9",
@@ -626,7 +626,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 643,
+   "line": 645,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType_of_weaklyQuasiFiniteAt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UH",
@@ -676,7 +676,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 640,
+   "line": 642,
    "decl": "Algebra.isSeparable_tower_top_of_isSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIF",
@@ -692,7 +692,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 456,
+   "line": 458,
    "decl": "Algebra.not_isStronglyTranscendental_of_quasiFiniteAt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PM",
@@ -716,7 +716,7 @@
      "db": "stacks",
      "comment": "Trace pairing"}],
    "module": "Mathlib.RingTheory.Trace.Defs",
-   "line": 167,
+   "line": 168,
    "decl": "Algebra.traceForm"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIJ",
@@ -724,7 +724,7 @@
      "db": "stacks",
      "comment": "Trace"}],
    "module": "Mathlib.RingTheory.Trace.Defs",
-   "line": 142,
+   "line": 143,
    "decl": "Algebra.trace_comp_trace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030G",
@@ -829,7 +829,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified",
-   "line": 189,
+   "line": 191,
    "decl": "AlgebraicGeometry.FormallyUnramified.hom_ext"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04XV",
@@ -1775,7 +1775,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Abelian.Basic",
-   "line": 110,
+   "line": 111,
    "decl": "CategoryTheory.Abelian"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0107",
@@ -1783,7 +1783,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Abelian.Images",
-   "line": 83,
+   "line": 85,
    "decl": "CategoryTheory.Abelian.coimageImageComparison"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05PP",
@@ -1791,7 +1791,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Abelian.FreydMitchell",
-   "line": 168,
+   "line": 172,
    "decl": "CategoryTheory.Abelian.freyd_mitchell"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0109",
@@ -1800,7 +1800,7 @@
      "comment":
      "The Stacks project uses this characterisation at the definition of an abelian category."}],
    "module": "Mathlib.CategoryTheory.Abelian.Basic",
-   "line": 257,
+   "line": 258,
    "decl": "CategoryTheory.Abelian.ofCoimageImageComparisonIsIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0037",
@@ -1808,7 +1808,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Adjunction.Basic",
-   "line": 109,
+   "line": 111,
    "decl": "CategoryTheory.Adjunction"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0DV0",
@@ -1816,7 +1816,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Adjunction.Basic",
-   "line": 561,
+   "line": 563,
    "decl": "CategoryTheory.Adjunction.comp"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0038",
@@ -1824,7 +1824,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Adjunction.Limits",
-   "line": 86,
+   "line": 89,
    "decl": "CategoryTheory.Adjunction.leftAdjoint_preservesColimits"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0038",
@@ -1832,7 +1832,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Adjunction.Limits",
-   "line": 195,
+   "line": 201,
    "decl": "CategoryTheory.Adjunction.rightAdjoint_preservesLimits"},
   {"refs":
    [{"url": "https://kerodon.net/tag/009Q",
@@ -1964,7 +1964,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Equivalence",
-   "line": 83,
+   "line": 85,
    "decl": "CategoryTheory.Equivalence"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02C3",
@@ -1972,7 +1972,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Equivalence",
-   "line": 527,
+   "line": 529,
    "decl": "CategoryTheory.Equivalence.essSurj_functor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02C3",
@@ -1980,7 +1980,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Equivalence",
-   "line": 545,
+   "line": 547,
    "decl": "CategoryTheory.Equivalence.faithful_functor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02C3",
@@ -1988,7 +1988,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Equivalence",
-   "line": 553,
+   "line": 555,
    "decl": "CategoryTheory.Equivalence.full_functor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001B",
@@ -2000,7 +2000,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Functor.Basic",
-   "line": 40,
+   "line": 42,
    "decl": "CategoryTheory.Functor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00ZY",
@@ -2056,7 +2056,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Final",
-   "line": 682,
+   "line": 683,
    "decl": "CategoryTheory.Functor.Initial.limitIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001Q",
@@ -2064,7 +2064,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Yoneda",
-   "line": 538,
+   "line": 540,
    "decl": "CategoryTheory.Functor.IsCorepresentable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001Q",
@@ -2072,7 +2072,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Yoneda",
-   "line": 515,
+   "line": 517,
    "decl": "CategoryTheory.Functor.IsRepresentable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02XK",
@@ -2096,7 +2096,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Equivalence",
-   "line": 628,
+   "line": 630,
    "decl": "CategoryTheory.Functor.asEquivalence"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00WW",
@@ -2196,7 +2196,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.IsConnected",
-   "line": 77,
+   "line": 79,
    "decl": "CategoryTheory.IsConnected"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/002V",
@@ -2257,7 +2257,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Iso",
-   "line": 54,
+   "line": 56,
    "decl": "CategoryTheory.Iso"},
   {"refs":
    [{"url": "https://kerodon.net/tag/032Z",
@@ -2323,7 +2323,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Types.Limits",
-   "line": 184,
+   "line": 186,
    "decl": "CategoryTheory.Limits.Types.hasLimitsOfSize"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/002Q",
@@ -2332,7 +2332,7 @@
      "comment": ""}],
    "module":
    "Mathlib.CategoryTheory.Limits.Constructions.LimitsOfProductsAndEqualizers",
-   "line": 406,
+   "line": 414,
    "decl":
    "CategoryTheory.Limits.hasFiniteColimits_of_hasCoequalizers_and_finite_coproducts"},
   {"refs":
@@ -2352,7 +2352,7 @@
      "comment": ""}],
    "module":
    "Mathlib.CategoryTheory.Limits.Constructions.LimitsOfProductsAndEqualizers",
-   "line": 399,
+   "line": 407,
    "decl":
    "CategoryTheory.Limits.has_colimits_of_hasCoequalizers_and_coproducts"},
   {"refs":
@@ -2400,7 +2400,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.NatTrans",
-   "line": 54,
+   "line": 55,
    "decl": "CategoryTheory.NatTrans"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001D",
@@ -2877,7 +2877,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Yoneda",
-   "line": 1068,
+   "line": 1070,
    "decl": "CategoryTheory.coyonedaLemma"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001A",
@@ -2885,7 +2885,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Discrete.Basic",
-   "line": 96,
+   "line": 98,
    "decl": "CategoryTheory.discreteCategory"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/003C",
@@ -2893,7 +2893,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 353,
+   "line": 354,
    "decl": "CategoryTheory.epi_iff_surjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FCF",
@@ -2917,7 +2917,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 327,
+   "line": 328,
    "decl": "CategoryTheory.mono_iff_injective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/003C",
@@ -2925,7 +2925,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 335,
+   "line": 336,
    "decl": "CategoryTheory.ofHom_epi_iff_surjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/003C",
@@ -2933,7 +2933,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 314,
+   "line": 315,
    "decl": "CategoryTheory.ofHom_mono_iff_injective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001K",
@@ -2950,7 +2950,7 @@
      "comment":
      "Alternative reference. There, results are obtained under the additional assumption\nthat `C` and `D` have pullbacks."}],
    "module": "Mathlib.CategoryTheory.Sites.CoverLifting",
-   "line": 275,
+   "line": 277,
    "decl": "CategoryTheory.ran_isSheaf_of_isCocontinuous"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001O",
@@ -2966,7 +2966,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Yoneda",
-   "line": 831,
+   "line": 833,
    "decl": "CategoryTheory.yonedaLemma"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q203425",
@@ -2990,7 +2990,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.CliffordAlgebra.Basic",
-   "line": 70,
+   "line": 71,
    "decl": "CliffordAlgebra"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q181296",
@@ -2998,7 +2998,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Defs",
-   "line": 116,
+   "line": 118,
    "decl": "CommGroup"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q858656",
@@ -3006,7 +3006,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 400,
+   "line": 402,
    "decl": "CommRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0900",
@@ -3022,7 +3022,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Defs.Filter",
-   "line": 296,
+   "line": 297,
    "decl": "CompactSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q848569",
@@ -3286,7 +3286,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Homotopy.Basic",
-   "line": 76,
+   "line": 78,
    "decl": "ContinuousMap.Homotopy"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q939927",
@@ -3294,7 +3294,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.ContinuousMap.StoneWeierstrass",
-   "line": 263,
+   "line": 264,
    "decl":
    "ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints"},
   {"refs":
@@ -3303,7 +3303,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Contracting",
-   "line": 97,
+   "line": 99,
    "decl": "ContractingWith.exists_fixedPoint"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2256541",
@@ -3343,7 +3343,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Distribution.Distribution",
-   "line": 204,
+   "line": 206,
    "decl": "Distribution.delta"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2039387",
@@ -3383,7 +3383,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
-   "line": 112,
+   "line": 114,
    "decl": "EuclideanSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q847073",
@@ -3391,7 +3391,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
-   "line": 178,
+   "line": 182,
    "decl": "EuclideanSpace.dist_eq"},
   {"refs":
    [{"url": "https://oeis.org/A005843",
@@ -3423,7 +3423,7 @@
      "db": "stacks",
      "comment": "Equivalence of (1) & (2)"}],
    "module": "Mathlib.FieldTheory.PrimitiveElement",
-   "line": 330,
+   "line": 332,
    "decl": "Field.exists_primitive_element_iff_finite_intermediateField"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HY",
@@ -3543,7 +3543,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.FractionalIdeal.Basic",
-   "line": 85,
+   "line": 86,
    "decl": "FractionalIdeal"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q431078",
@@ -3559,7 +3559,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.FreeGroup.Basic",
-   "line": 456,
+   "line": 457,
    "decl": "FreeGroup"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q184743",
@@ -3583,7 +3583,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.ContinuedFractions.Euler",
-   "line": 236,
+   "line": 238,
    "decl": "GenContFract.convs_euler"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q83478",
@@ -3591,7 +3591,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Defs",
-   "line": 33,
+   "line": 34,
    "decl": "Group"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1755242",
@@ -3599,7 +3599,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.Nilpotent",
-   "line": 231,
+   "line": 232,
    "decl": "Group.IsNilpotent"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q759832",
@@ -3768,7 +3768,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.Quotient.Operations",
-   "line": 247,
+   "line": 248,
    "decl": "Ideal.quotientInfRingEquivPiQuotient"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00DS",
@@ -3800,7 +3800,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.Defs",
-   "line": 112,
+   "line": 113,
    "decl": "InnerProductSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q203484",
@@ -3824,7 +3824,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Data.Int.Fib.Basic",
-   "line": 28,
+   "line": 30,
    "decl": "Int.fib"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FZ",
@@ -3832,7 +3832,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
-   "line": 697,
+   "line": 701,
    "decl": "IntermediateField.FG"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FZ",
@@ -3922,7 +3922,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Irreducible.Defs",
-   "line": 45,
+   "line": 47,
    "decl": "Irreducible"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09H0",
@@ -3946,7 +3946,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.DivInvMonoid",
-   "line": 190,
+   "line": 192,
    "decl": "IsAddCyclic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0317",
@@ -4058,7 +4058,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Artinian.Defs",
-   "line": 66,
+   "line": 67,
    "decl": "IsArtinianRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00J8",
@@ -4074,7 +4074,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Artinian.Module",
-   "line": 505,
+   "line": 509,
    "decl": "IsArtinianRing.setOfPred_isMaximal_finite"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2342396",
@@ -4082,7 +4082,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
-   "line": 81,
+   "line": 83,
    "decl": "IsBoundedLinearMap"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q320369",
@@ -4114,7 +4114,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Normed.Operator.Compact.Basic",
-   "line": 68,
+   "line": 70,
    "decl": "IsCompactOperator"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q104752",
@@ -4130,7 +4130,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.DivInvMonoid",
-   "line": 195,
+   "line": 197,
    "decl": "IsCyclic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0AUW",
@@ -4146,7 +4146,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 424,
+   "line": 426,
    "decl": "IsDomain"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q845060",
@@ -4242,7 +4242,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Homeomorph.Defs",
-   "line": 555,
+   "line": 557,
    "decl": "IsHomeomorph"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00H0",
@@ -4459,7 +4459,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 547,
+   "line": 549,
    "decl": "IsSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09H2",
@@ -4467,7 +4467,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 632,
+   "line": 634,
    "decl": "IsSeparable.tower_top"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q571124",
@@ -4527,7 +4527,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
-   "line": 435,
+   "line": 437,
    "decl": "IsTranscendenceBasis.cardinalMk_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030F",
@@ -4535,7 +4535,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
-   "line": 430,
+   "line": 432,
    "decl": "IsTranscendenceBasis.lift_cardinalMk_eq"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q659746",
@@ -4559,7 +4559,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.BilinearMap",
-   "line": 538,
+   "line": 544,
    "decl": "LinearMap.BilinForm"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q190546",
@@ -4760,7 +4760,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
-   "line": 394,
+   "line": 395,
    "decl": "Metric.ball"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q253214",
@@ -4776,7 +4776,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Defs",
-   "line": 71,
+   "line": 72,
    "decl": "MetricSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q189569",
@@ -4784,7 +4784,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Basis.Defs",
-   "line": 85,
+   "line": 86,
    "decl": "Module.Basis"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q752487",
@@ -4816,7 +4816,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Tower",
-   "line": 53,
+   "line": 54,
    "decl": "Module.Finite.right"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0564",
@@ -4924,7 +4924,7 @@
      "db": "stacks",
      "comment": "Generalized from fields to division rings."}],
    "module": "Mathlib.LinearAlgebra.Basis.VectorSpace",
-   "line": 156,
+   "line": 158,
    "decl": "Module.Free.of_divisionRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/089R",
@@ -4940,7 +4940,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.Algebra.Module.StablyFree.Basic",
-   "line": 35,
+   "line": 37,
    "decl": "Module.IsStablyFree"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q942423",
@@ -5007,7 +5007,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.LinearAlgebra.Dimension.Basic",
-   "line": 67,
+   "line": 68,
    "decl": "Module.rank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00L1",
@@ -5112,7 +5112,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Hom.Defs",
-   "line": 367,
+   "line": 376,
    "decl": "MonoidHom"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5120,7 +5120,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Action.Defs",
-   "line": 133,
+   "line": 137,
    "decl": "MulAction"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1330377",
@@ -5184,7 +5184,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.Divisors",
-   "line": 401,
+   "line": 404,
    "decl": "Nat.Perfect"},
   {"refs":
    [{"url": "https://oeis.org/A000040",
@@ -5304,7 +5304,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Data.Nat.MaxPrimeFac",
-   "line": 40,
+   "line": 42,
    "decl": "Nat.maxPrimeFac"},
   {"refs":
    [{"url": "https://oeis.org/A020639",
@@ -5312,7 +5312,7 @@
      "db": "oeis",
      "comment": "the sequence skips `n = 0` which is a junk value"}],
    "module": "Mathlib.Data.Nat.Prime.Defs",
-   "line": 219,
+   "line": 223,
    "decl": "Nat.minFac"},
   {"refs":
    [{"url": "https://oeis.org/A059481",
@@ -5492,7 +5492,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Polynomial.Basic",
-   "line": 71,
+   "line": 73,
    "decl": "Polynomial"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/18.9.E21",
@@ -5572,7 +5572,7 @@
      "db": "stacks",
      "comment": "The construction of the splitting field."}],
    "module": "Mathlib.FieldTheory.SplittingField.Construction",
-   "line": 213,
+   "line": 214,
    "decl": "Polynomial.SplittingField"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HU",
@@ -5580,7 +5580,7 @@
      "db": "stacks",
      "comment": "Splitting part"}],
    "module": "Mathlib.FieldTheory.SplittingField.Construction",
-   "line": 273,
+   "line": 274,
    "decl": "Polynomial.SplittingField.splits"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00H5",
@@ -5605,7 +5605,7 @@
      "comment":
      "Here we only require `f` splits instead of `K` is algebraically closed."}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 462,
+   "line": 464,
    "decl": "Polynomial.nodup_aroots_iff_of_splits"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1003025",
@@ -5621,7 +5621,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Preorder",
-   "line": 45,
+   "line": 46,
    "decl": "Preorder.smallCategory"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/08YG",
@@ -5661,7 +5661,7 @@
      "db": "stacks",
      "comment": "without the finite presentation part"}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.ConstructibleSet",
-   "line": 140,
+   "line": 142,
    "decl": "PrimeSpectrum.exists_range_eq_of_isConstructible"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00I0",
@@ -5669,7 +5669,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.ConstructibleSet",
-   "line": 159,
+   "line": 161,
    "decl":
    "PrimeSpectrum.isClosed_of_stableUnderSpecialization_of_isConstructible"},
   {"refs":
@@ -5727,7 +5727,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.ConstructibleSet",
-   "line": 166,
+   "line": 168,
    "decl":
    "PrimeSpectrum.isOpen_of_stableUnderGeneralization_of_isConstructible"},
   {"refs":
@@ -5808,7 +5808,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
-   "line": 140,
+   "line": 141,
    "decl": "PseudoMetricSpace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0069",
@@ -5849,7 +5849,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.RatFunc.Basic",
-   "line": 473,
+   "line": 476,
    "decl": "RatFunc.instField"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q12916",
@@ -5953,7 +5953,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 307,
+   "line": 311,
    "decl": "RingHom"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HB",
@@ -5969,7 +5969,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Finiteness.Defs",
-   "line": 178,
+   "line": 180,
    "decl": "RingHom.Finite"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00GK",
@@ -5993,7 +5993,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.RootSystem.Defs",
-   "line": 119,
+   "line": 123,
    "decl": "RootPairing.IsRootSystem"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q768074",
@@ -6090,7 +6090,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Data.Set.Operations",
-   "line": 219,
+   "line": 221,
    "decl": "Set.prod"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01C6",
@@ -6170,7 +6170,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.Algebra.Field.Subfield.Defs",
-   "line": 132,
+   "line": 133,
    "decl": "Subfield"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q466109",
@@ -6316,7 +6316,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
-   "line": 1083,
+   "line": 1084,
    "decl": "TangentBundle"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q909601",
@@ -6324,7 +6324,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
-   "line": 1033,
+   "line": 1034,
    "decl": "TangentSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1411887",
@@ -6341,7 +6341,7 @@
      "comment":
      "In fact we prove a stronger version with arbitrary target category."}],
    "module": "Mathlib.Topology.Sheaves.Forget",
-   "line": 49,
+   "line": 51,
    "decl": "TopCat.Presheaf.isSheaf_iff_isSheaf_comp'"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q179899",
@@ -6438,7 +6438,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.TotalMonoidAlgebra.Defs",
-   "line": 36,
+   "line": 38,
    "decl": "TotalAddMonoidAlgebra"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q30704565",
@@ -6446,7 +6446,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.TotalMonoidAlgebra.Defs",
-   "line": 49,
+   "line": 53,
    "decl": "TotalMonoidAlgebra"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q652446",
@@ -6487,7 +6487,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 355,
+   "line": 357,
    "decl":
    "_private.Mathlib.RingTheory.ZariskisMainTheorem.0.Algebra.not_isStronglyTranscendental_of_weaklyQuasiFiniteAt_of_isDomain_aux"},
   {"refs":
@@ -6624,7 +6624,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.UrysohnsLemma",
-   "line": 321,
+   "line": 323,
    "decl": "exists_continuous_zero_one_of_isClosed"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q193286",
@@ -6783,7 +6783,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
-   "line": 278,
+   "line": 280,
    "decl": "inner_mul_inner_self_le"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00H8",
@@ -6859,7 +6859,7 @@
      "comment": ""}],
    "module":
    "Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts",
-   "line": 512,
+   "line": 518,
    "decl": "intervalIntegral.integral_comp_mul_deriv"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004W",
@@ -6966,7 +6966,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
-   "line": 537,
+   "line": 539,
    "decl": "lift_trdeg_add_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0CKM",
@@ -6982,7 +6982,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.LinearIndependent.Basic",
-   "line": 515,
+   "line": 517,
    "decl": "linearIndependent_monoidHom"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1138992",
@@ -7030,7 +7030,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Minpoly.Basic",
-   "line": 39,
+   "line": 40,
    "decl": "minpoly"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q3275652",
@@ -7140,7 +7140,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsSepClosed",
-   "line": 321,
+   "line": 324,
    "decl": "separableClosure.isGalois"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030K",
@@ -7164,7 +7164,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
-   "line": 78,
+   "line": 79,
    "decl": "spectralRadius"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIL",
@@ -7196,6 +7196,6 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
-   "line": 546,
+   "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "98037be3b7178c8dfa40df02f36404ed7847718f"}
+ "commit": "03e1264c3c38a09ff6c139d01965aefa40350717"}
