@@ -1,4 +1,4 @@
-{"generated": "2026-12-11T15:32:43Z",
+{"generated": "2026-12-11T16:10:59Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -1171,7 +1171,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Sites.Proetale",
-   "line": 96,
+   "line": 99,
    "decl": "AlgebraicGeometry.Scheme.ProEt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01RS",
@@ -1727,7 +1727,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.LocallyConvex.Bounded",
-   "line": 58,
+   "line": 61,
    "decl": "Bornology.IsVonNBounded"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q163875",
@@ -1791,7 +1791,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Abelian.FreydMitchell",
-   "line": 172,
+   "line": 175,
    "decl": "CategoryTheory.Abelian.freyd_mitchell"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0109",
@@ -2032,7 +2032,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Final",
-   "line": 95,
+   "line": 98,
    "decl": "CategoryTheory.Functor.Final"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04E7",
@@ -2040,7 +2040,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Final",
-   "line": 338,
+   "line": 341,
    "decl": "CategoryTheory.Functor.Final.colimitIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001C",
@@ -2056,7 +2056,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Final",
-   "line": 684,
+   "line": 687,
    "decl": "CategoryTheory.Functor.Initial.limitIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001Q",
@@ -2229,7 +2229,7 @@
      "comment": ""}],
    "module":
    "Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives",
-   "line": 378,
+   "line": 381,
    "decl": "CategoryTheory.IsGrothendieckAbelian.enoughInjectives"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FCG",
@@ -2484,7 +2484,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Subcategory",
-   "line": 280,
+   "line": 283,
    "decl": "CategoryTheory.ObjectProperty.extensionProduct_assoc"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FX2",
@@ -2492,7 +2492,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.CategoryTheory.Triangulated.Subcategory",
-   "line": 306,
+   "line": 309,
    "decl":
    "CategoryTheory.ObjectProperty.extensionProduct_retractClosure_retractClosure_le"},
   {"refs":
@@ -2509,7 +2509,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.CategoryTheory.Triangulated.Subcategory",
-   "line": 323,
+   "line": 326,
    "decl":
    "CategoryTheory.ObjectProperty.retractClosure_extensionProduct_retractClosure_retractClosure"},
   {"refs":
@@ -2567,7 +2567,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Preadditive.Basic",
-   "line": 59,
+   "line": 62,
    "decl": "CategoryTheory.Preadditive"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VR",
@@ -2763,7 +2763,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Descent.IsStack",
-   "line": 49,
+   "line": 52,
    "decl": "CategoryTheory.Pseudofunctor.IsStack"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00ZA",
@@ -2837,7 +2837,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Monoidal.Braided.Basic",
-   "line": 361,
+   "line": 364,
    "decl": "CategoryTheory.SymmetricCategory"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05QK",
@@ -3704,7 +3704,7 @@
      "comment":
      "Here we define depth using vanishing of Ext groups, it coincides with the\nregular sequence characterization in the case R is Noetherian and IM ≠ M."}],
    "module": "Mathlib.RingTheory.Depth.Basic",
-   "line": 70,
+   "line": 73,
    "decl": "Ideal.depth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00FK",
@@ -4058,7 +4058,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Artinian.Defs",
-   "line": 67,
+   "line": 70,
    "decl": "IsArtinianRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00J8",
@@ -4066,7 +4066,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Artinian.Ring",
-   "line": 53,
+   "line": 56,
    "decl": "IsArtinianRing.isNilpotent_jacobson"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00J7",
@@ -4074,7 +4074,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Artinian.Module",
-   "line": 509,
+   "line": 512,
    "decl": "IsArtinianRing.setOfPred_isMaximal_finite"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2342396",
@@ -4114,7 +4114,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Normed.Operator.Compact.Basic",
-   "line": 70,
+   "line": 73,
    "decl": "IsCompactOperator"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q104752",
@@ -4298,7 +4298,7 @@
      "db": "stacks",
      "comment": "The local ring case."}],
    "module": "Mathlib.RingTheory.Depth.Basic",
-   "line": 75,
+   "line": 78,
    "decl": "IsLocalRing.depth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/06RR",
@@ -4314,7 +4314,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Depth.Basic",
-   "line": 347,
+   "line": 350,
    "decl": "IsLocalRing.ideal_depth_eq_sSup_length_isRegular"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/07BJ",
@@ -4824,7 +4824,7 @@
      "db": "stacks",
      "comment": "The case M = S"}],
    "module": "Mathlib.RingTheory.Finiteness.ModuleFinitePresentation",
-   "line": 80,
+   "line": 83,
    "decl": "Module.FinitePresentation.of_finite_of_finitePresentation"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/058D",
@@ -4932,7 +4932,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Grassmannian",
-   "line": 67,
+   "line": 70,
    "decl": "Module.Grassmannian"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BC3",
@@ -5080,7 +5080,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Depth.Basic",
-   "line": 262,
+   "line": 265,
    "decl": "ModuleCat.depth_min_fst_trd_le_snd_right"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00LX",
@@ -5088,7 +5088,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.RingTheory.Depth.Basic",
-   "line": 298,
+   "line": 301,
    "decl": "ModuleCat.depth_min_snd_fst_sub_one_le_trd_right"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00LX",
@@ -5096,7 +5096,7 @@
      "db": "stacks",
      "comment": "(3)"}],
    "module": "Mathlib.RingTheory.Depth.Basic",
-   "line": 277,
+   "line": 280,
    "decl": "ModuleCat.depth_min_snd_trd_add_one_le_fst_right"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/074D",
@@ -5136,7 +5136,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.FactorisationProperties",
-   "line": 63,
+   "line": 66,
    "decl": "Nat.Abundant"},
   {"refs":
    [{"url": "https://oeis.org/A005100",
@@ -5144,7 +5144,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.FactorisationProperties",
-   "line": 68,
+   "line": 71,
    "decl": "Nat.Deficient"},
   {"refs":
    [{"url": "https://oeis.org/A002997",
@@ -5204,7 +5204,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.FactorisationProperties",
-   "line": 74,
+   "line": 77,
    "decl": "Nat.Pseudoperfect"},
   {"refs":
    [{"url": "https://oeis.org/A006037",
@@ -5212,7 +5212,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.FactorisationProperties",
-   "line": 80,
+   "line": 83,
    "decl": "Nat.Weird"},
   {"refs":
    [{"url": "https://oeis.org/A000110",
@@ -5228,7 +5228,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Data.Nat.Choose.Central",
-   "line": 37,
+   "line": 40,
    "decl": "Nat.centralBinom"},
   {"refs":
    [{"url": "https://oeis.org/A007318",
@@ -5368,7 +5368,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.Enumerative.Stirling",
-   "line": 55,
+   "line": 58,
    "decl": "Nat.stirlingFirst"},
   {"refs":
    [{"url": "https://oeis.org/A048993",
@@ -5376,7 +5376,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.Enumerative.Stirling",
-   "line": 118,
+   "line": 121,
    "decl": "Nat.stirlingSecond"},
   {"refs":
    [{"url": "https://oeis.org/A000178",
@@ -5436,7 +5436,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.NumberField.Basic",
-   "line": 47,
+   "line": 50,
    "decl": "NumberField"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1358313",
@@ -5444,7 +5444,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.NumberField.Basic",
-   "line": 109,
+   "line": 112,
    "decl": "NumberField.RingOfIntegers"},
   {"refs":
    [{"url": "https://oeis.org/A005408",
@@ -6009,7 +6009,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
-   "line": 48,
+   "line": 51,
    "decl": "SSet.Nonsingular"},
   {"refs":
    [{"url": "https://kerodon.net/tag/02MK",
@@ -6017,7 +6017,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
-   "line": 58,
+   "line": 61,
    "decl": "SSet.Nonsingular.of_mono"},
   {"refs":
    [{"url": "https://kerodon.net/tag/003A",
@@ -6050,7 +6050,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
-   "line": 74,
+   "line": 77,
    "decl": "SSet.instNonsingularNerve"},
   {"refs":
    [{"url": "https://kerodon.net/tag/003C",
@@ -6066,7 +6066,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
-   "line": 91,
+   "line": 94,
    "decl": "SSet.nonDegenerate_δ"},
   {"refs":
    [{"url": "https://kerodon.net/tag/01BB",
@@ -6520,7 +6520,7 @@
      "db": "stacks",
      "comment": "third part"}],
    "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Basic",
-   "line": 210,
+   "line": 213,
    "decl": "associatedPrimes.prod"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02M3",
@@ -6528,7 +6528,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Basic",
-   "line": 169,
+   "line": 172,
    "decl": "associatedPrimes.subset_of_injective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02M3",
@@ -6536,7 +6536,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Basic",
-   "line": 175,
+   "line": 178,
    "decl": "associatedPrimes.subset_union_of_exact"},
   {"refs":
    [{"url": "https://oeis.org/A027641",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "b16b4255deb11327b7e293abd5f28fd3ec0afc6e"}
+ "commit": "bff6d0640df35c3bd05cac1ece5e05094ca453c9"}
