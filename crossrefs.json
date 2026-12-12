@@ -1,4 +1,4 @@
-{"generated": "2026-12-12T13:23:37Z",
+{"generated": "2026-12-12T15:10:08Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -134,7 +134,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Algebra.Equiv",
-   "line": 727,
+   "line": 730,
    "decl": "AlgEquiv.aut"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BME",
@@ -3407,7 +3407,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.Algebra.Field.Defs",
-   "line": 180,
+   "line": 183,
    "decl": "Field"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030N",
@@ -3615,7 +3615,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Homeomorph.Defs",
-   "line": 41,
+   "line": 44,
    "decl": "Homeomorph"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0118",
@@ -3695,7 +3695,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.Quotient.Defs",
-   "line": 64,
+   "line": 67,
    "decl": "Ideal.Quotient.ring"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00LI",
@@ -3946,7 +3946,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.DivInvMonoid",
-   "line": 192,
+   "line": 195,
    "decl": "IsAddCyclic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0317",
@@ -4130,7 +4130,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.DivInvMonoid",
-   "line": 197,
+   "line": 200,
    "decl": "IsCyclic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0AUW",
@@ -4162,7 +4162,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Localization.FractionRing",
-   "line": 234,
+   "line": 237,
    "decl": "IsFractionRing.toField"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I0",
@@ -4242,7 +4242,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Homeomorph.Defs",
-   "line": 557,
+   "line": 560,
    "decl": "IsHomeomorph"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00H0",
@@ -4543,7 +4543,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Order.RelClasses",
-   "line": 272,
+   "line": 275,
    "decl": "IsWellOrder"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/005U",
@@ -4760,7 +4760,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
-   "line": 395,
+   "line": 398,
    "decl": "Metric.ball"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q253214",
@@ -4776,7 +4776,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Defs",
-   "line": 72,
+   "line": 75,
    "decl": "MetricSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q189569",
@@ -4784,7 +4784,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Basis.Defs",
-   "line": 84,
+   "line": 87,
    "decl": "Module.Basis"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q752487",
@@ -5572,7 +5572,7 @@
      "db": "stacks",
      "comment": "The construction of the splitting field."}],
    "module": "Mathlib.FieldTheory.SplittingField.Construction",
-   "line": 214,
+   "line": 217,
    "decl": "Polynomial.SplittingField"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HU",
@@ -5580,7 +5580,7 @@
      "db": "stacks",
      "comment": "Splitting part"}],
    "module": "Mathlib.FieldTheory.SplittingField.Construction",
-   "line": 274,
+   "line": 277,
    "decl": "Polynomial.SplittingField.splits"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00H5",
@@ -5808,7 +5808,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
-   "line": 141,
+   "line": 144,
    "decl": "PseudoMetricSpace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0069",
@@ -5841,7 +5841,7 @@
      "db": "stacks",
      "comment": "Second part."}],
    "module": "Mathlib.Algebra.Ring.Rat",
-   "line": 57,
+   "line": 60,
    "decl": "Rat.instCharZero"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FK",
@@ -5953,7 +5953,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Hom.Defs",
-   "line": 311,
+   "line": 314,
    "decl": "RingHom"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HB",
@@ -6783,7 +6783,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
-   "line": 280,
+   "line": 283,
    "decl": "inner_mul_inner_self_le"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00H8",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "3edbd1172030665ab485ff56ed56ad5ee5340551"}
+ "commit": "f1d23bf8abfec4356d6244d4312d37a6d53bc89a"}
