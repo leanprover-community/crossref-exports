@@ -1,4 +1,4 @@
-{"generated": "2026-12-11T16:50:03Z",
+{"generated": "2026-12-12T10:58:47Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -861,7 +861,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Noetherian",
-   "line": 214,
+   "line": 217,
    "decl": "AlgebraicGeometry.IsLocallyNoetherian.quasiSeparatedSpace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01OZ",
@@ -869,7 +869,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Noetherian",
-   "line": 313,
+   "line": 316,
    "decl": "AlgebraicGeometry.IsNoetherian.noetherianSpace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BX5",
@@ -1457,7 +1457,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Noetherian",
-   "line": 357,
+   "line": 360,
    "decl": "AlgebraicGeometry.finite_irreducibleComponents_of_isNoetherian"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01OX",
@@ -1465,7 +1465,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Noetherian",
-   "line": 199,
+   "line": 202,
    "decl":
    "AlgebraicGeometry.instQuasiCompactOfIsLocallyNoetherianOfIsOpenImmersion"},
   {"refs":
@@ -1563,7 +1563,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Noetherian",
-   "line": 330,
+   "line": 333,
    "decl": "AlgebraicGeometry.quasiCompact_of_noetherianSpace_source"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02IZ",
@@ -3278,7 +3278,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
-   "line": 109,
+   "line": 112,
    "decl": "ContinuousLinearMap.adjoint"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q746083",
@@ -5272,7 +5272,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.Fermat",
-   "line": 36,
+   "line": 44,
    "decl": "Nat.fermatNumber"},
   {"refs":
    [{"url": "https://oeis.org/A000045",
@@ -6138,7 +6138,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Topology.Spectral.Basic",
-   "line": 38,
+   "line": 41,
    "decl": "SpectralSpace"},
   {"refs":
    [{"url": "https://oeis.org/A005117",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "b76c62c5dd1d80b76febaddf602f541059a8fc30"}
+ "commit": "af23947b0a3c07748b3eb00e6bd76d4069b14a6e"}
