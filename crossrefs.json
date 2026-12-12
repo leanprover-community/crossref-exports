@@ -1,4 +1,4 @@
-{"generated": "2026-12-12T15:10:08Z",
+{"generated": "2026-12-12T20:02:16Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -288,7 +288,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 562,
+   "line": 563,
    "decl": "Algebra.H1Cotangent.exact_liftBaseChange_map_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -296,7 +296,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 547,
+   "line": 548,
    "decl": "Algebra.H1Cotangent.exact_map_δ"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -304,7 +304,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 555,
+   "line": 556,
    "decl": "Algebra.H1Cotangent.exact_δ_mapBaseChange"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HV",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "f1d23bf8abfec4356d6244d4312d37a6d53bc89a"}
+ "commit": "7170c5959a4cb3b082b989384d39eb11aabb2708"}
