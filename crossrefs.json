@@ -1,4 +1,4 @@
-{"generated": "2026-12-13T20:10:44Z",
+{"generated": "2026-12-13T21:54:43Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3610,6 +3610,14 @@
    "line": 148,
    "decl": "Group.IsSolvable"},
   {"refs":
+   [{"url": "https://stacks.math.columbia.edu/tag/04GG",
+     "id": "04GG",
+     "db": "stacks",
+     "comment": "(1) ↔ (2)"}],
+   "module": "Mathlib.RingTheory.Henselian",
+   "line": 193,
+   "decl": "HenselianLocalRing.TFAE"},
+  {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q202906",
      "id": "Q202906",
      "db": "wikidata",
@@ -4306,7 +4314,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Henselian",
-   "line": 252,
+   "line": 337,
    "decl": "IsLocalRing.eq_of_eval_eq_zero_of_not_isUnit_sub"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00LW",
@@ -7198,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "52e777f7c0cc7e62586e936544c7e4b065143858"}
+ "commit": "374df6e4a15e28768304a0cf56aaaca6d66e4e0f"}
