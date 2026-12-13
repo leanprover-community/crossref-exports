@@ -1,4 +1,4 @@
-{"generated": "2026-12-12T20:02:16Z",
+{"generated": "2026-12-13T20:10:44Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -240,7 +240,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Unramified.LocalRing",
-   "line": 92,
+   "line": 95,
    "decl": "Algebra.FormallyUnramified.map_maximalIdeal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02FM",
@@ -248,7 +248,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Unramified.LocalRing",
-   "line": 99,
+   "line": 102,
    "decl": "Algebra.FormallyUnramified.of_map_maximalIdeal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/08JZ",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "7170c5959a4cb3b082b989384d39eb11aabb2708"}
+ "commit": "52e777f7c0cc7e62586e936544c7e4b065143858"}
