@@ -1,4 +1,4 @@
-{"generated": "2026-12-14T11:46:47Z",
+{"generated": "2026-12-14T12:20:41Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5945,7 +5945,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.OrderOfVanishing.Basic",
-   "line": 328,
+   "line": 327,
    "decl": "Ring.ordFrac"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02MD",
@@ -5953,7 +5953,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.OrderOfVanishing.Basic",
-   "line": 243,
+   "line": 242,
    "decl": "Ring.ordMonoidWithZeroHom"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1194212",
@@ -7206,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "458aada7e6978fced20719fb308bc2623832819e"}
+ "commit": "afe3708f17f5fbedbbda746a6a5d4d8d74e40a89"}
