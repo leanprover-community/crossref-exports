@@ -1,4 +1,4 @@
-{"generated": "2026-12-13T21:54:43Z",
+{"generated": "2026-12-14T02:49:15Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -167,7 +167,7 @@
      "db": "stacks",
      "comment": "(8)"}],
    "module": "Mathlib.RingTheory.Smooth.NoetherianDescent",
-   "line": 292,
+   "line": 291,
    "decl": "Algebra.Etale.exists_subalgebra_fg"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/08WD",
@@ -537,7 +537,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Smooth.NoetherianDescent",
-   "line": 266,
+   "line": 265,
    "decl": "Algebra.Smooth.exists_finiteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00T7",
@@ -7206,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "374df6e4a15e28768304a0cf56aaaca6d66e4e0f"}
+ "commit": "bcc06535f883616dc5bbe0d6717b96c876d316f6"}
