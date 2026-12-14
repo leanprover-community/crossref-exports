@@ -1,4 +1,4 @@
-{"generated": "2026-12-14T12:51:48Z",
+{"generated": "2026-12-14T13:27:58Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -748,7 +748,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
-   "line": 127,
+   "line": 130,
    "decl": "AlgebraicClosure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02QR",
@@ -1611,7 +1611,7 @@
      "db": "oeis",
      "comment": "the sequence skips `n = 0`"}],
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Misc",
-   "line": 328,
+   "line": 331,
    "decl": "ArithmeticFunction.cardDistinctFactors"},
   {"refs":
    [{"url": "https://oeis.org/A001222",
@@ -1619,7 +1619,7 @@
      "db": "oeis",
      "comment": "the sequence skips `n = 0`"}],
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Misc",
-   "line": 261,
+   "line": 264,
    "decl": "ArithmeticFunction.cardFactors"},
   {"refs":
    [{"url": "https://oeis.org/A002322",
@@ -1635,7 +1635,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Misc",
-   "line": 105,
+   "line": 108,
    "decl": "ArithmeticFunction.id"},
   {"refs":
    [{"url": "https://oeis.org/A008836",
@@ -1659,7 +1659,7 @@
      "db": "oeis",
      "comment": "values for `k = 0`, `n > 0`"}],
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Misc",
-   "line": 145,
+   "line": 148,
    "decl": "ArithmeticFunction.sigma"},
   {"refs":
    [{"url": "https://oeis.org/A057427",
@@ -3439,7 +3439,7 @@
      "db": "stacks",
      "comment": "Part 2, `finInsepDegree` variant"}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Tower",
-   "line": 204,
+   "line": 207,
    "decl": "Field.finInsepDegree_mul_finInsepDegree_of_isAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HJ",
@@ -3495,7 +3495,7 @@
      "db": "stacks",
      "comment": "Part 2"}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Tower",
-   "line": 196,
+   "line": 199,
    "decl": "Field.insepDegree_mul_insepDegree_of_isAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030L",
@@ -3511,7 +3511,7 @@
      "db": "stacks",
      "comment": "Part 1"}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Tower",
-   "line": 181,
+   "line": 184,
    "decl": "Field.sepDegree_mul_sepDegree_of_isAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FS",
@@ -3535,7 +3535,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.Fixed",
-   "line": 341,
+   "line": 344,
    "decl": "FixedPoints.finrank_eq_card"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1497184",
@@ -4647,7 +4647,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.LucasLehmer",
-   "line": 159,
+   "line": 162,
    "decl": "LucasLehmer.s"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q44337",
@@ -4800,7 +4800,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Dual.Defs",
-   "line": 60,
+   "line": 63,
    "decl": "Module.Dual"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0519",
@@ -6640,7 +6640,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Calculus.LocalExtr.Rolle",
-   "line": 62,
+   "line": 65,
    "decl": "exists_deriv_eq_zero"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/03GD",
@@ -6998,7 +6998,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.LucasLehmer",
-   "line": 586,
+   "line": 589,
    "decl": "lucas_lehmer_sufficiency"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/03GE",
@@ -7022,7 +7022,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.LucasLehmer",
-   "line": 39,
+   "line": 42,
    "decl": "mersenne"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00ES",
@@ -7107,7 +7107,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Dimension.Free",
-   "line": 64,
+   "line": 67,
    "decl": "rank_mul_rank"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q97623888",
@@ -7206,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "bdc725ffaa1df8a7d6e06c6ea92c75b5b98ffe96"}
+ "commit": "167f7a0123d3786704ba2d1635b8d2a8f668b75d"}
