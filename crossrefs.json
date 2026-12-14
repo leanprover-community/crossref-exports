@@ -1,4 +1,4 @@
-{"generated": "2026-12-14T12:20:41Z",
+{"generated": "2026-12-14T12:51:48Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -392,7 +392,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.RingTheory.Algebraic.Integral",
-   "line": 111,
+   "line": 114,
    "decl": "Algebra.IsAlgebraic.of_finite"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0G1M",
@@ -400,7 +400,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Algebraic.Integral",
-   "line": 697,
+   "line": 700,
    "decl": "Algebra.IsAlgebraic.rank_fractionRing_mvPolynomial"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0G1M",
@@ -408,7 +408,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Algebraic.Integral",
-   "line": 691,
+   "line": 694,
    "decl": "Algebra.IsAlgebraic.rank_fractionRing_polynomial"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GF",
@@ -424,7 +424,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Algebraic.Integral",
-   "line": 363,
+   "line": 366,
    "decl": "Algebra.IsAlgebraic.trans"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UE",
@@ -684,7 +684,7 @@
      "db": "stacks",
      "comment": "Norm"}],
    "module": "Mathlib.RingTheory.Norm.Defs",
-   "line": 59,
+   "line": 62,
    "decl": "Algebra.norm"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q2",
@@ -1735,7 +1735,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.SetTheory.Cardinal.Defs",
-   "line": 83,
+   "line": 86,
    "decl": "Cardinal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/079B",
@@ -1876,7 +1876,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Comma.Basic",
-   "line": 67,
+   "line": 70,
    "decl": "CategoryTheory.Comma"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/003B",
@@ -2080,7 +2080,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.FiberedCategory.Cartesian",
-   "line": 77,
+   "line": 80,
    "decl": "CategoryTheory.Functor.IsStronglyCartesian"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02XK",
@@ -2382,7 +2382,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Monoidal.Category",
-   "line": 164,
+   "line": 167,
    "decl": "CategoryTheory.MonoidalCategory"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BSI",
@@ -3262,7 +3262,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Connected.Basic",
-   "line": 702,
+   "line": 705,
    "decl": "ConnectedSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q170058",
@@ -3543,7 +3543,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.FractionalIdeal.Basic",
-   "line": 86,
+   "line": 89,
    "decl": "FractionalIdeal"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q431078",
@@ -3768,7 +3768,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1216,
+   "line": 1219,
    "decl": "Ideal.minimalPrimes.equivIrreducibleComponents"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q193878",
@@ -3873,7 +3873,7 @@
      "comment":
      "The result is the definition of algebraically closedness in Stacks Project. This statement is 09GR (4) ⟹ (1)."}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 259,
+   "line": 262,
    "decl": "IntermediateField.eq_bot_of_isAlgClosed_of_isAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BMF",
@@ -3946,7 +3946,7 @@
      "db": "stacks",
      "comment": "(1) as predicate on a space"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 170,
+   "line": 173,
    "decl": "IrreducibleSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q245462",
@@ -3970,7 +3970,7 @@
      "db": "stacks",
      "comment": "The definition of `IsAlgClosed` in mathlib is 09GR (4)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 62,
+   "line": 65,
    "decl": "IsAlgClosed"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -3978,7 +3978,7 @@
      "db": "stacks",
      "comment": "(4) ⟹ (2)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 230,
+   "line": 233,
    "decl": "IsAlgClosed.degree_eq_one_of_irreducible"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -3986,7 +3986,7 @@
      "db": "stacks",
      "comment": "(4) ⟹ (3)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 78,
+   "line": 81,
    "decl": "IsAlgClosed.exists_root"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GU",
@@ -3994,7 +3994,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 364,
+   "line": 367,
    "decl": "IsAlgClosed.lift"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -4002,7 +4002,7 @@
      "db": "stacks",
      "comment": "(3) ⟹ (4)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 181,
+   "line": 184,
    "decl": "IsAlgClosed.of_exists_root"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GS",
@@ -4010,7 +4010,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 278,
+   "line": 281,
    "decl": "IsAlgClosure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GV",
@@ -4018,7 +4018,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 419,
+   "line": 422,
    "decl": "IsAlgClosure.equiv"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GC",
@@ -4274,7 +4274,7 @@
      "db": "stacks",
      "comment": "(1) as predicate on subsets of a space"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 48,
+   "line": 51,
    "decl": "IsIrreducible"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0379",
@@ -4282,7 +4282,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 223,
+   "line": 226,
    "decl": "IsIrreducible.image"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1142704",
@@ -4403,7 +4403,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 408,
+   "line": 411,
    "decl": "IsPreirreducible.preimage_of_dense_isPreirreducible_fiber"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1667469",
@@ -4575,7 +4575,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
-   "line": 813,
+   "line": 816,
    "decl": "LinearMap.BilinForm.apply_mul_apply_le_of_forall_zero_le"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q364089",
@@ -4696,7 +4696,7 @@
      "comment":
      "See also `PrimeSpectrum.discreteTopology_iff_finite_isMaximal_and_sInf_le_nilradical`."}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 749,
+   "line": 752,
    "decl": "MaximalSpectrum.toPiLocalizationEquiv"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q516776",
@@ -4704,7 +4704,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
-   "line": 492,
+   "line": 495,
    "decl": "Measurable"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q3054889",
@@ -4712,7 +4712,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
-   "line": 63,
+   "line": 66,
    "decl": "MeasurableSet"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q3058218",
@@ -4720,7 +4720,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
-   "line": 47,
+   "line": 50,
    "decl": "MeasurableSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q3153745",
@@ -4956,7 +4956,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Module.Projective",
-   "line": 64,
+   "line": 67,
    "decl": "Module.Projective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0310",
@@ -5160,7 +5160,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.CarmichaelNumber",
-   "line": 47,
+   "line": 50,
    "decl": "Nat.IsCarmichael"},
   {"refs":
    [{"url": "https://oeis.org/A001358",
@@ -5176,7 +5176,7 @@
      "db": "oeis",
      "comment": "cardinality"}],
    "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
-   "line": 218,
+   "line": 221,
    "decl": "Nat.Partition.distincts"},
   {"refs":
    [{"url": "https://oeis.org/A000009",
@@ -5184,7 +5184,7 @@
      "db": "oeis",
      "comment": "cardinality"}],
    "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
-   "line": 214,
+   "line": 217,
    "decl": "Nat.Partition.odds"},
   {"refs":
    [{"url": "https://oeis.org/A000396",
@@ -5288,7 +5288,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Data.Nat.Fib.Basic",
-   "line": 54,
+   "line": 57,
    "decl": "Nat.fib"},
   {"refs":
    [{"url": "https://oeis.org/A006318",
@@ -5645,7 +5645,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1358,
+   "line": 1361,
    "decl": "PrimeSpectrum.basicOpen_eq_zeroLocus_of_isIdempotentElem"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00FL",
@@ -5653,7 +5653,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 925,
+   "line": 928,
    "decl": "PrimeSpectrum.denseRange_comap_iff_minimalPrimes"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00EE",
@@ -5661,7 +5661,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1061,
+   "line": 1064,
    "decl": "PrimeSpectrum.existsUnique_idempotent_basicOpen_eq_of_isClopen"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00F8",
@@ -5686,7 +5686,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 854,
+   "line": 857,
    "decl": "PrimeSpectrum.isClosed_range_of_stableUnderSpecialization"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BR8",
@@ -5710,7 +5710,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1388,
+   "line": 1391,
    "decl": "PrimeSpectrum.isIdempotentElemEquivClopens"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/037G",
@@ -5744,7 +5744,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 862,
+   "line": 865,
    "decl": "PrimeSpectrum.stableUnderSpecialization_range_iff"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00EC",
@@ -5752,7 +5752,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1364,
+   "line": 1367,
    "decl": "PrimeSpectrum.zeroLocus_eq_basicOpen_of_isIdempotentElem"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q386228",
@@ -6446,7 +6446,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.TotalMonoidAlgebra.Defs",
-   "line": 38,
+   "line": 41,
    "decl": "TotalAddMonoidAlgebra"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q30704565",
@@ -6454,7 +6454,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.TotalMonoidAlgebra.Defs",
-   "line": 53,
+   "line": 56,
    "decl": "TotalMonoidAlgebra"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q652446",
@@ -6731,7 +6731,7 @@
      "db": "stacks",
      "comment": "(3)"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 124,
+   "line": 127,
    "decl": "exists_mem_irreducibleComponents_subset_of_isIrreducible"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q189136",
@@ -6875,7 +6875,7 @@
      "db": "stacks",
      "comment": "(4)"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 134,
+   "line": 137,
    "decl": "irreducibleComponent"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004V",
@@ -6883,7 +6883,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 103,
+   "line": 106,
    "decl": "irreducibleComponents"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/037A",
@@ -6891,7 +6891,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 500,
+   "line": 503,
    "decl": "irreducibleComponentsEquivOfIsPreirreducibleFiber"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HF",
@@ -6925,7 +6925,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 107,
+   "line": 110,
    "decl": "isClosed_of_mem_irreducibleComponents"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HX",
@@ -6942,7 +6942,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 75,
+   "line": 78,
    "decl": "isIrreducible_iff_closure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HE",
@@ -7014,7 +7014,7 @@
      "db": "stacks",
      "comment": "(4)"}],
    "module": "Mathlib.Topology.Irreducible",
-   "line": 144,
+   "line": 147,
    "decl": "mem_irreducibleComponent"},
   {"refs":
    [{"url": "https://oeis.org/A000225",
@@ -7030,7 +7030,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
-   "line": 1232,
+   "line": 1235,
    "decl": "minimalPrimes.equivIrreducibleComponents"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GM",
@@ -7206,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "afe3708f17f5fbedbbda746a6a5d4d8d74e40a89"}
+ "commit": "bdc725ffaa1df8a7d6e06c6ea92c75b5b98ffe96"}
