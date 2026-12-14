@@ -1,4 +1,4 @@
-{"generated": "2026-12-14T02:49:15Z",
+{"generated": "2026-12-14T11:46:47Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -1860,7 +1860,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 242,
+   "line": 246,
    "decl": "CategoryTheory.Category"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001M",
@@ -1884,7 +1884,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 324,
+   "line": 328,
    "decl": "CategoryTheory.Epi"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2370,7 +2370,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 331,
+   "line": 335,
    "decl": "CategoryTheory.Mono"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FFK",
@@ -7206,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "bcc06535f883616dc5bbe0d6717b96c876d316f6"}
+ "commit": "458aada7e6978fced20719fb308bc2623832819e"}
