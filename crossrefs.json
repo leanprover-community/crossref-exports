@@ -1,4 +1,4 @@
-{"generated": "2026-12-15T16:45:53Z",
+{"generated": "2026-12-15T17:03:22Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4082,7 +4082,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Artinian.Module",
-   "line": 512,
+   "line": 511,
    "decl": "IsArtinianRing.setOfPred_isMaximal_finite"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2342396",
@@ -7206,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "efb448445f31fa215b43ce9f0d58418a72679e45"}
+ "commit": "4cbef74aac2815b0e3917de7a5c6815bc411231e"}
