@@ -1,4 +1,4 @@
-{"generated": "2026-12-14T13:27:58Z",
+{"generated": "2026-12-15T16:45:53Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6,7 +6,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Action.Defs",
-   "line": 121,
+   "line": 124,
    "decl": "AddAction"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1330377",
@@ -2990,7 +2990,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.CliffordAlgebra.Basic",
-   "line": 73,
+   "line": 76,
    "decl": "CliffordAlgebra"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q181296",
@@ -3006,7 +3006,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 402,
+   "line": 406,
    "decl": "CommRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0900",
@@ -3286,7 +3286,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Homotopy.Basic",
-   "line": 78,
+   "line": 81,
    "decl": "ContinuousMap.Homotopy"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q939927",
@@ -3551,7 +3551,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.FreeGroup.Basic",
-   "line": 442,
+   "line": 445,
    "decl": "FreeAddGroup"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q431078",
@@ -3559,7 +3559,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.FreeGroup.Basic",
-   "line": 457,
+   "line": 460,
    "decl": "FreeGroup"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q184743",
@@ -4154,7 +4154,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 426,
+   "line": 430,
    "decl": "IsDomain"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q845060",
@@ -5128,7 +5128,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Action.Defs",
-   "line": 137,
+   "line": 140,
    "decl": "MulAction"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1330377",
@@ -5929,7 +5929,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 133,
+   "line": 137,
    "decl": "Ring"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02MD",
@@ -6324,7 +6324,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
-   "line": 1084,
+   "line": 1087,
    "decl": "TangentBundle"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q909601",
@@ -6332,7 +6332,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
-   "line": 1034,
+   "line": 1037,
    "decl": "TangentSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1411887",
@@ -7206,4 +7206,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "167f7a0123d3786704ba2d1635b8d2a8f668b75d"}
+ "commit": "efb448445f31fa215b43ce9f0d58418a72679e45"}
