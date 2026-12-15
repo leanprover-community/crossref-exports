@@ -1,4 +1,4 @@
-{"generated": "2026-12-15T18:15:40Z",
+{"generated": "2026-12-15T18:23:00Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3407,7 +3407,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Distribution.Distribution",
-   "line": 206,
+   "line": 208,
    "decl": "Distribution.delta"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2039387",
@@ -7626,4 +7626,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "8c8fcdf01eba7d4c9e5a9ef7fb2ab4c2c3e3a3de"}
+ "commit": "f6cd0673a49f02d6e4e9f2c5b05c5e9b1da792b1"}
