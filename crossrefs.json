@@ -1,4 +1,4 @@
-{"generated": "2026-12-15T18:23:00Z",
+{"generated": "2026-12-16T16:17:39Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3022,7 +3022,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Topology.Category.Profinite.Basic",
-   "line": 101,
+   "line": 104,
    "decl": "CompHaus.toProfiniteObj"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000016",
@@ -3487,7 +3487,7 @@
      "db": "stacks",
      "comment": "The moreover part"}],
    "module": "Mathlib.FieldTheory.PrimitiveElement",
-   "line": 206,
+   "line": 209,
    "decl": "Field.exists_primitive_element"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030N",
@@ -3495,7 +3495,7 @@
      "db": "stacks",
      "comment": "Equivalence of (1) & (2)"}],
    "module": "Mathlib.FieldTheory.PrimitiveElement",
-   "line": 332,
+   "line": 335,
    "decl": "Field.exists_primitive_element_iff_finite_intermediateField"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HY",
@@ -3503,7 +3503,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.PrimitiveElement",
-   "line": 54,
+   "line": 57,
    "decl": "Field.exists_primitive_element_of_finite_top"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HK",
@@ -7626,4 +7626,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "f6cd0673a49f02d6e4e9f2c5b05c5e9b1da792b1"}
+ "commit": "30995d2de8a8f7fcb6811441242d31b02a5edd3a"}
