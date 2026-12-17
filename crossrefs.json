@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T05:11:32Z",
+{"generated": "2026-12-17T06:39:19Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -424,7 +424,7 @@
      "db": "stacks",
      "comment": "part two"}],
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 478,
+   "line": 481,
    "decl": "Algebra.IsAlgebraic.tower_top"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GJ",
@@ -4146,7 +4146,7 @@
      "db": "stacks",
      "comment": "part one"}],
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 466,
+   "line": 469,
    "decl": "IsAlgebraic.tower_top"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00GW",
@@ -6450,7 +6450,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 677,
+   "line": 680,
    "decl": "Subalgebra.isField_of_algebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FD",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "2190f2429b2d21f4ca15930557877aa937f294df"}
+ "commit": "f8b5d3f1457e61aff8633a9d62badb63398ec45a"}
