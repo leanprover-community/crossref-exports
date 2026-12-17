@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T03:22:13Z",
+{"generated": "2026-12-17T04:04:45Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -110,7 +110,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 136,
+   "line": 139,
    "decl": "AdjoinRoot.instAlgebra"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FX",
@@ -118,7 +118,7 @@
      "db": "stacks",
      "comment": "first part, see also 09FI"}],
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 624,
+   "line": 627,
    "decl": "AdjoinRoot.instField"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q53875",
@@ -232,7 +232,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Smooth.Quotient",
-   "line": 95,
+   "line": 99,
    "decl": "Algebra.FormallySmooth.of_surjective_of_ker_eq_map_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UM",
@@ -448,7 +448,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Nilpotent.GeometricallyReduced",
-   "line": 95,
+   "line": 98,
    "decl": "Algebra.IsGeometricallyReduced.of_forall_fg"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/096E",
@@ -1228,7 +1228,7 @@
      "comment":
      "Injective part of (1) => (3), only assuming the morphism is locally of finite type."}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 676,
+   "line": 679,
    "decl":
    "AlgebraicGeometry.Scheme.exists_hom_hom_comp_eq_comp_of_locallyOfFiniteType"},
   {"refs":
@@ -1237,16 +1237,16 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 1020,
+   "line": 1023,
    "decl": "AlgebraicGeometry.Scheme.exists_isAffine_of_isLimit"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01Z5",
      "id": "01Z5",
      "db": "stacks",
      "comment":
-     "Use IsQuasiAffine.of_isAffineHom to get `D.obj j` quasi-affine for `j ≥ i` "}],
+     "Use {name}`IsQuasiAffine.of_isAffineHom` to get `D.obj j` quasi-affine for `j ≥ i` "}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 967,
+   "line": 970,
    "decl": "AlgebraicGeometry.Scheme.exists_isQuasiAffine_of_isLimit"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/023Q",
@@ -1273,7 +1273,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 44,
+   "line": 47,
    "decl": "AlgebraicGeometry.Scheme.nonempty_of_isLimit"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01J7",
@@ -1415,7 +1415,7 @@
      "db": "stacks",
      "comment": "Affine open version of (1)."}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 1041,
+   "line": 1044,
    "decl": "AlgebraicGeometry.exists_isAffineOpen_preimage_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02UP",
@@ -1432,7 +1432,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 288,
+   "line": 291,
    "decl": "AlgebraicGeometry.exists_map_preimage_eq_map_preimage"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01Z3",
@@ -1440,7 +1440,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 104,
+   "line": 107,
    "decl": "AlgebraicGeometry.exists_mem_of_isClosed_of_nonempty"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01Z3",
@@ -1449,7 +1449,7 @@
      "comment":
      "Variant where the closed sets are indexed by the objects over a fixed index."}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 153,
+   "line": 156,
    "decl": "AlgebraicGeometry.exists_mem_of_isClosed_of_nonempty'"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01Z4",
@@ -1457,7 +1457,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.AlgebraicGeometry.AffineTransitionLimit",
-   "line": 333,
+   "line": 336,
    "decl": "AlgebraicGeometry.exists_preimage_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BA8",
@@ -3519,7 +3519,7 @@
      "db": "stacks",
      "comment": "`sepDegree` is defined as the right-hand side of 09HJ"}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
-   "line": 578,
+   "line": 581,
    "decl": "Field.finSepDegree_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HA",
@@ -4074,7 +4074,7 @@
      "db": "stacks",
      "comment": "see also `IsAdicComplete.of_bijective_iff`"}],
    "module": "Mathlib.RingTheory.AdicCompletion.Basic",
-   "line": 57,
+   "line": 60,
    "decl": "IsAdicComplete"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -4539,7 +4539,7 @@
      "db": "stacks",
      "comment": "See also 00GM"}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
-   "line": 258,
+   "line": 261,
    "decl": "IsPurelyInseparable.trans"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00KU",
@@ -4920,7 +4920,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic",
-   "line": 102,
+   "line": 105,
    "decl": "MeasureTheory.condExp"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q838611",
@@ -6778,7 +6778,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Defs.Induced",
-   "line": 63,
+   "line": 66,
    "decl": "TopologicalSpace.induced"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09YG",
@@ -7084,7 +7084,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.NoetherNormalization",
-   "line": 289,
+   "line": 292,
    "decl": "exists_integral_inj_algHom_of_fg"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PV",
@@ -7181,9 +7181,10 @@
    [{"url": "https://stacks.math.columbia.edu/tag/0CY7",
      "id": "0CY7",
      "db": "stacks",
-     "comment": "See also https://en.wikipedia.org/wiki/Zariski%27s_lemma."}],
+     "comment":
+     "See also {url}`https://en.wikipedia.org/wiki/Zariski%27s_lemma`."}],
    "module": "Mathlib.RingTheory.Jacobson.Ring",
-   "line": 698,
+   "line": 701,
    "decl": "finite_of_finite_type_of_isJacobsonRing"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q875399",
@@ -7262,7 +7263,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Defs.Induced",
-   "line": 76,
+   "line": 79,
    "decl": "instTopologicalSpaceSubtype"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q862761",
@@ -7370,7 +7371,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
-   "line": 209,
+   "line": 212,
    "decl": "isPurelyInseparable_iff_pow_mem"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q0",
@@ -7574,9 +7575,9 @@
    [{"url": "https://stacks.math.columbia.edu/tag/030K",
      "id": "030K",
      "db": "stacks",
-     "comment": "$E/E_{sep}$ is purely inseparable."}],
+     "comment": "$`E/E_{sep}` is purely inseparable."}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
-   "line": 479,
+   "line": 482,
    "decl": "separableClosure.isPurelyInseparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030K",
@@ -7616,7 +7617,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule",
-   "line": 42,
+   "line": 45,
    "decl": "trapezoidal_integral"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030H",
@@ -7626,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "d5740e5bf84437b7abb3b9fab7f06410a2076985"}
+ "commit": "a04ee16d35176faa07f8c821fc2b080c15362ca5"}
