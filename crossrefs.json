@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T16:02:49Z",
+{"generated": "2026-12-17T21:48:42Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -1719,7 +1719,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Bornology.Basic",
-   "line": 51,
+   "line": 54,
    "decl": "Bornology"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q726212",
@@ -1727,7 +1727,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.Bornology.Basic",
-   "line": 100,
+   "line": 103,
    "decl": "Bornology.IsBounded"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q17003677",
@@ -1783,7 +1783,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Abelian.Basic",
-   "line": 111,
+   "line": 114,
    "decl": "CategoryTheory.Abelian"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0107",
@@ -1808,7 +1808,7 @@
      "comment":
      "The Stacks project uses this characterisation at the definition of an abelian category."}],
    "module": "Mathlib.CategoryTheory.Abelian.Basic",
-   "line": 258,
+   "line": 261,
    "decl": "CategoryTheory.Abelian.ofCoimageImageComparisonIsIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0037",
@@ -1900,7 +1900,7 @@
      "db": "stacks",
      "comment": "This is the middle object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 54,
+   "line": 58,
    "decl": "CategoryTheory.Equalizer.FirstObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1908,7 +1908,7 @@
      "db": "stacks",
      "comment": "The middle object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 272,
+   "line": 278,
    "decl": "CategoryTheory.Equalizer.Presieve.Arrows.FirstObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1916,7 +1916,7 @@
      "db": "stacks",
      "comment": "The rightmost object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 287,
+   "line": 293,
    "decl": "CategoryTheory.Equalizer.Presieve.Arrows.SecondObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1924,7 +1924,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 354,
+   "line": 360,
    "decl": "CategoryTheory.Equalizer.Presieve.Arrows.sheaf_condition"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1932,7 +1932,7 @@
      "db": "stacks",
      "comment": "This is the rightmost object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 187,
+   "line": 193,
    "decl": "CategoryTheory.Equalizer.Presieve.SecondObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1940,7 +1940,7 @@
      "db": "stacks",
      "comment": "This is the map `pr₀*` there."}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 194,
+   "line": 200,
    "decl": "CategoryTheory.Equalizer.Presieve.firstMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1948,7 +1948,7 @@
      "db": "stacks",
      "comment": "This is the map `pr₁*` there."}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 204,
+   "line": 210,
    "decl": "CategoryTheory.Equalizer.Presieve.secondMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1956,7 +1956,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 238,
+   "line": 244,
    "decl": "CategoryTheory.Equalizer.Presieve.sheaf_condition"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -1964,7 +1964,7 @@
      "db": "stacks",
      "comment": "This is the left morphism of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.EqualizerSheafCondition",
-   "line": 88,
+   "line": 93,
    "decl": "CategoryTheory.Equalizer.forkMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001J",
@@ -2112,7 +2112,7 @@
      "db": "stacks",
      "comment": "This is basically this Stacks entry."}],
    "module": "Mathlib.CategoryTheory.Sites.CoverPreserving",
-   "line": 154,
+   "line": 159,
    "decl": "CategoryTheory.Functor.isContinuous_of_coverPreserving"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z4",
@@ -2124,7 +2124,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
-   "line": 72,
+   "line": 78,
    "decl": "CategoryTheory.GrothendieckTopology"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z7",
@@ -2132,7 +2132,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
-   "line": 277,
+   "line": 286,
    "decl": "CategoryTheory.GrothendieckTopology.instInfSet"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z6",
@@ -2140,7 +2140,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
-   "line": 263,
+   "line": 272,
    "decl": "CategoryTheory.GrothendieckTopology.instLEGrothendieckTopology"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z6",
@@ -2148,7 +2148,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
-   "line": 270,
+   "line": 279,
    "decl": "CategoryTheory.GrothendieckTopology.instPartialOrder"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z5",
@@ -2156,7 +2156,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
-   "line": 172,
+   "line": 180,
    "decl": "CategoryTheory.GrothendieckTopology.intersection_covering"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z7",
@@ -2164,7 +2164,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
-   "line": 297,
+   "line": 306,
    "decl": "CategoryTheory.GrothendieckTopology.isGLB_sInf"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z5",
@@ -2172,7 +2172,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.CategoryTheory.Sites.Grothendieck",
-   "line": 161,
+   "line": 168,
    "decl": "CategoryTheory.GrothendieckTopology.superset_covering"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FCF",
@@ -2188,7 +2188,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Presentable.Directed",
-   "line": 526,
+   "line": 529,
    "decl": "CategoryTheory.IsCardinalFiltered.exists_cardinal_directed"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04AZ",
@@ -2220,7 +2220,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Presentable.Directed",
-   "line": 542,
+   "line": 545,
    "decl": "CategoryTheory.IsFiltered.exists_directed"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/079B",
@@ -2424,7 +2424,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.CategoryTheory.Triangulated.Generators",
-   "line": 192,
+   "line": 195,
    "decl": "CategoryTheory.ObjectProperty.IsClassicalTriangulatedGenerator"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00YK",
@@ -2476,7 +2476,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.CategoryTheory.Triangulated.Generators",
-   "line": 125,
+   "line": 128,
    "decl": "CategoryTheory.ObjectProperty.IsStrongTriangulatedGenerator"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02MS",
@@ -2583,7 +2583,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 74,
+   "line": 82,
    "decl": "CategoryTheory.Presheaf.IsSheaf"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2591,7 +2591,7 @@
      "db": "stacks",
      "comment": "The map `pr₀*` there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 608,
+   "line": 618,
    "decl": "CategoryTheory.Presheaf.firstMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2599,7 +2599,7 @@
      "db": "stacks",
      "comment": "The middle object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 587,
+   "line": 596,
    "decl": "CategoryTheory.Presheaf.firstObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2607,7 +2607,7 @@
      "db": "stacks",
      "comment": "The left morphism the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 593,
+   "line": 603,
    "decl": "CategoryTheory.Presheaf.forkMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2615,7 +2615,7 @@
      "db": "stacks",
      "comment": "The map `pr₁*` there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 613,
+   "line": 623,
    "decl": "CategoryTheory.Presheaf.secondMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2623,7 +2623,7 @@
      "db": "stacks",
      "comment": "The rightmost object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 602,
+   "line": 612,
    "decl": "CategoryTheory.Presheaf.secondObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2632,7 +2632,7 @@
      "comment":
      "This is a concrete version of the elements of the middle object there."}],
    "module": "Mathlib.CategoryTheory.Sites.IsSheafFor",
-   "line": 97,
+   "line": 103,
    "decl": "CategoryTheory.Presieve.FamilyOfElements"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Z8",
@@ -2640,16 +2640,16 @@
      "db": "stacks",
      "comment": "Direct reformulation"}],
    "module": "Mathlib.CategoryTheory.Sites.IsSheafFor",
-   "line": 474,
+   "line": 490,
    "decl": "CategoryTheory.Presieve.YonedaSheafCondition"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VH",
      "id": "00VH",
      "db": "stacks",
      "comment":
-     "Note that Stacks calls a category together with a pretopology a site,\nand [MM92] calls this a basis for a topology."}],
+     "Note that Stacks calls a category together with a pretopology a site,\nand Mac Lane and Moerdijk (1992) call this a basis for a topology."}],
    "module": "Mathlib.CategoryTheory.Sites.Pretopology",
-   "line": 64,
+   "line": 67,
    "decl": "CategoryTheory.Pretopology"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00ZC",
@@ -2657,7 +2657,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Pretopology",
-   "line": 112,
+   "line": 115,
    "decl": "CategoryTheory.Pretopology.toGrothendieck"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/07GE",
@@ -2665,7 +2665,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Sites.Pretopology",
-   "line": 177,
+   "line": 180,
    "decl": "CategoryTheory.Pretopology.trivial"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0145",
@@ -2763,7 +2763,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.CategoryTheory.Sites.Descent.IsPrestack",
-   "line": 159,
+   "line": 162,
    "decl": "CategoryTheory.Pseudofunctor.IsPrestack"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/026F",
@@ -2877,7 +2877,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Abelian.Transfer",
-   "line": 86,
+   "line": 94,
    "decl": "CategoryTheory.abelianOfAdjunction"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001P",
@@ -2958,7 +2958,7 @@
      "comment":
      "Alternative reference. There, results are obtained under the additional assumption\nthat `C` and `D` have pullbacks."}],
    "module": "Mathlib.CategoryTheory.Sites.CoverLifting",
-   "line": 277,
+   "line": 280,
    "decl": "CategoryTheory.ran_isSheaf_of_isCocontinuous"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001O",
@@ -3042,7 +3042,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Compactness.CompactlyCoherentSpace",
-   "line": 58,
+   "line": 61,
    "decl": "CompactlyCoherentSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q848569",
@@ -3058,7 +3058,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 671,
+   "line": 674,
    "decl": "CompletelyNormalSpace"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000012",
@@ -3066,7 +3066,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.CompletelyRegular",
-   "line": 69,
+   "line": 72,
    "decl": "CompletelyRegularSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q11567",
@@ -3282,7 +3282,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Computability.Partrec",
-   "line": 242,
+   "line": 246,
    "decl": "Computable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0900",
@@ -3290,7 +3290,7 @@
      "db": "stacks",
      "comment": "The Stacks entry proves profiniteness."}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 869,
+   "line": 872,
    "decl": "ConnectedComponents.t2"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1491995",
@@ -3355,7 +3355,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
-   "line": 59,
+   "line": 62,
    "decl": "ConvexCone"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000057",
@@ -3407,7 +3407,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Distribution.Distribution",
-   "line": 208,
+   "line": 211,
    "decl": "Distribution.delta"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2039387",
@@ -3431,7 +3431,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.EuclideanDomain.Defs",
-   "line": 73,
+   "line": 76,
    "decl": "EuclideanDomain"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q644719",
@@ -3471,7 +3471,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.ExtremallyDisconnected",
-   "line": 46,
+   "line": 49,
    "decl": "ExtremallyDisconnected"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FD",
@@ -3767,7 +3767,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.Oka",
-   "line": 38,
+   "line": 43,
    "decl": "Ideal.IsOka"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05KE",
@@ -3775,7 +3775,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.Oka",
-   "line": 49,
+   "line": 54,
    "decl": "Ideal.IsOka.isPrime_of_maximal_not"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q863912",
@@ -3920,7 +3920,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.Defs",
-   "line": 113,
+   "line": 117,
    "decl": "InnerProductSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q203484",
@@ -4466,7 +4466,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Noetherian.Defs",
-   "line": 190,
+   "line": 193,
    "decl": "IsNoetherianRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00L0",
@@ -4783,7 +4783,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Homotopy.LocallyContractible",
-   "line": 82,
+   "line": 91,
    "decl": "LocallyContractibleSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1572357",
@@ -5608,7 +5608,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 515,
+   "line": 518,
    "decl": "NormalSpace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GA",
@@ -5668,7 +5668,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.Padics.PadicNumbers",
-   "line": 545,
+   "line": 548,
    "decl": "Padic"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000030",
@@ -5708,7 +5708,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Polynomial.Chebyshev",
-   "line": 848,
+   "line": 851,
    "decl": "Polynomial.Chebyshev.T_derivative_eq_U"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/18.18.E21",
@@ -5716,7 +5716,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Polynomial.Chebyshev",
-   "line": 1081,
+   "line": 1084,
    "decl": "Polynomial.Chebyshev.T_mul_T"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/18.5.E1",
@@ -5756,7 +5756,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Polynomial.Chebyshev",
-   "line": 498,
+   "line": 501,
    "decl": "Polynomial.Chebyshev.two_mul_T_eq_U_sub_U"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HV",
@@ -6061,7 +6061,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Basic",
-   "line": 281,
+   "line": 284,
    "decl": "R0Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000134",
@@ -6069,7 +6069,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Basic",
-   "line": 957,
+   "line": 960,
    "decl": "R1Space"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FR",
@@ -6157,7 +6157,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 79,
+   "line": 82,
    "decl": "RegularSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q205966",
@@ -6588,7 +6588,7 @@
      "db": "stacks",
      "comment": "part 1"}],
    "module": "Mathlib.Topology.Separation.Basic",
-   "line": 226,
+   "line": 229,
    "decl": "Subtype.t0Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000001",
@@ -6600,7 +6600,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.Topology.Separation.Basic",
-   "line": 74,
+   "line": 77,
    "decl": "T0Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000002",
@@ -6608,7 +6608,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Basic",
-   "line": 366,
+   "line": 369,
    "decl": "T1Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000004",
@@ -6616,7 +6616,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 408,
+   "line": 411,
    "decl": "T25Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000003",
@@ -6624,7 +6624,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Hausdorff",
-   "line": 83,
+   "line": 86,
    "decl": "T2Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000006",
@@ -6632,7 +6632,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.CompletelyRegular",
-   "line": 249,
+   "line": 252,
    "decl": "T35Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000005",
@@ -6640,7 +6640,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 457,
+   "line": 460,
    "decl": "T3Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000007",
@@ -6648,7 +6648,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 632,
+   "line": 635,
    "decl": "T4Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000008",
@@ -6656,7 +6656,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 753,
+   "line": 756,
    "decl": "T5Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000067",
@@ -6866,7 +6866,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.UniformSpace.Defs",
-   "line": 197,
+   "line": 199,
    "decl": "UniformSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1052579",
@@ -7236,9 +7236,9 @@
      "id": "00JB",
      "db": "stacks",
      "comment":
-     "A ring is Artinian if and only if it has finite length as a module over itself.\n**Any such ring is both Artinian and Noetherian.**"}],
+     "A ring is Artinian if and only if it has finite length as a module over itself.\n*Any such ring is both Artinian and Noetherian.*"}],
    "module": "Mathlib.RingTheory.HopkinsLevitzki",
-   "line": 142,
+   "line": 146,
    "decl": "instIsNoetherianRingOfIsArtinianRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BMJ",
@@ -7255,7 +7255,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.PicardGroup",
-   "line": 885,
+   "line": 893,
    "decl": "instSubsingletonPicOfIsDomainOfIsGCDMonoid"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q77613467",
@@ -7330,7 +7330,7 @@
      "comment":
      "A ring is Artinian if and only if it has finite length as a module over itself."}],
    "module": "Mathlib.RingTheory.HopkinsLevitzki",
-   "line": 136,
+   "line": 140,
    "decl": "isArtinianRing_iff_isFiniteLength"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00KH",
@@ -7338,7 +7338,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.HopkinsLevitzki",
-   "line": 178,
+   "line": 182,
    "decl": "isArtinianRing_iff_isNoetherianRing_krullDimLE_zero"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004W",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "dc77a618d284e20f317ba3d3af7068794ebe13e6"}
+ "commit": "a9579791846fd8b9cadd516216c2092eeda99397"}
