@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T14:19:15Z",
+{"generated": "2026-12-17T16:02:49Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3880,7 +3880,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.Quotient.Operations",
-   "line": 251,
+   "line": 260,
    "decl": "Ideal.quotientInfRingEquivPiQuotient"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00DS",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "195dfe046cb5f9d810b445381533a97a441dde9e"}
+ "commit": "dc77a618d284e20f317ba3d3af7068794ebe13e6"}
