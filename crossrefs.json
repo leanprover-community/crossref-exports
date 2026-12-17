@@ -1,4 +1,4 @@
-{"generated": "2026-12-16T16:17:39Z",
+{"generated": "2026-12-17T02:07:10Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3599,7 +3599,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Basic.Finite.Defs",
-   "line": 104,
+   "line": 107,
    "decl": "Finite"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HY",
@@ -4034,7 +4034,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.Real.Irrational",
-   "line": 34,
+   "line": 37,
    "decl": "Irrational"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q2989575",
@@ -7626,4 +7626,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "30995d2de8a8f7fcb6811441242d31b02a5edd3a"}
+ "commit": "7aefd505c8b97a609ec9a17be14b1b461a201aae"}
