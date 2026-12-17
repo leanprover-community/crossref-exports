@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T06:39:19Z",
+{"generated": "2026-12-17T13:59:07Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3607,7 +3607,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.FieldTheory.Finite.Basic",
-   "line": 252,
+   "line": 255,
    "decl": "FiniteField.card"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000028",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "f8b5d3f1457e61aff8633a9d62badb63398ec45a"}
+ "commit": "3a6829b47bf9917af6eb1aa75895553fb788e90c"}
