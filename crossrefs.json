@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T03:05:30Z",
+{"generated": "2026-12-17T03:22:13Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -296,7 +296,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 563,
+   "line": 566,
    "decl": "Algebra.H1Cotangent.exact_liftBaseChange_map_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -304,7 +304,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 548,
+   "line": 551,
    "decl": "Algebra.H1Cotangent.exact_map_δ"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -312,7 +312,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 556,
+   "line": 559,
    "decl": "Algebra.H1Cotangent.exact_δ_mapBaseChange"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HV",
@@ -472,7 +472,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 840,
+   "line": 843,
    "decl": "Algebra.IsSeparable.trans"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030O",
@@ -716,7 +716,7 @@
      "db": "stacks",
      "comment": "Trace"}],
    "module": "Mathlib.RingTheory.Trace.Defs",
-   "line": 68,
+   "line": 71,
    "decl": "Algebra.trace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIK",
@@ -724,7 +724,7 @@
      "db": "stacks",
      "comment": "Trace pairing"}],
    "module": "Mathlib.RingTheory.Trace.Defs",
-   "line": 168,
+   "line": 171,
    "decl": "Algebra.traceForm"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIJ",
@@ -732,7 +732,7 @@
      "db": "stacks",
      "comment": "Trace"}],
    "module": "Mathlib.RingTheory.Trace.Defs",
-   "line": 143,
+   "line": 146,
    "decl": "Algebra.trace_comp_trace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030G",
@@ -3082,7 +3082,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 54,
+   "line": 57,
    "decl": "Complex.besselJ"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.4.E1",
@@ -3090,7 +3090,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 83,
+   "line": 86,
    "decl": "Complex.besselJ_neg_int"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/4.14.E2",
@@ -3178,7 +3178,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 141,
+   "line": 144,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_add_one"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E2",
@@ -3186,7 +3186,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 182,
+   "line": 185,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_add_one_int"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E2",
@@ -3194,7 +3194,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 160,
+   "line": 163,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_sub_one"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E2",
@@ -3202,7 +3202,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 187,
+   "line": 190,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_sub_one_int"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G0",
@@ -3258,7 +3258,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 165,
+   "line": 168,
    "decl": "Complex.two_mul_deriv_besselJ"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E1",
@@ -3266,7 +3266,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 173,
+   "line": 176,
    "decl": "Complex.two_mul_deriv_besselJ_int"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E1",
@@ -3274,7 +3274,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 122,
+   "line": 125,
    "decl": "Complex.two_mul_self_mul_besselJ"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1148456",
@@ -3447,7 +3447,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
-   "line": 114,
+   "line": 117,
    "decl": "EuclideanSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q847073",
@@ -3455,7 +3455,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
-   "line": 182,
+   "line": 185,
    "decl": "EuclideanSpace.dist_eq"},
   {"refs":
    [{"url": "https://oeis.org/A005843",
@@ -3527,7 +3527,7 @@
      "db": "stacks",
      "comment": "The equality condition"}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 779,
+   "line": 782,
    "decl": "Field.finSepDegree_eq_finrank_iff"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HJ",
@@ -3535,7 +3535,7 @@
      "db": "stacks",
      "comment": "We use `finSepDegree` to state a more general result."}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 236,
+   "line": 239,
    "decl": "Field.finSepDegree_eq_of_isAlgClosed"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HA",
@@ -3543,7 +3543,7 @@
      "db": "stacks",
      "comment": "The inequality"}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 747,
+   "line": 750,
    "decl": "Field.finSepDegree_le_finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HK",
@@ -3551,7 +3551,7 @@
      "db": "stacks",
      "comment": "Part 1, `finSepDegree` variant"}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 286,
+   "line": 289,
    "decl": "Field.finSepDegree_mul_finSepDegree_of_isAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030L",
@@ -3559,7 +3559,7 @@
      "db": "stacks",
      "comment": "Part 2"}],
    "module": "Mathlib.FieldTheory.SeparableClosure",
-   "line": 281,
+   "line": 284,
    "decl": "Field.insepDegree"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HK",
@@ -3575,7 +3575,7 @@
      "db": "stacks",
      "comment": "Part 1"}],
    "module": "Mathlib.FieldTheory.SeparableClosure",
-   "line": 276,
+   "line": 279,
    "decl": "Field.sepDegree"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HK",
@@ -3671,7 +3671,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.ContinuedFractions.Basic",
-   "line": 109,
+   "line": 113,
    "decl": "GenContFract"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q5361532",
@@ -3679,7 +3679,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.ContinuedFractions.Euler",
-   "line": 238,
+   "line": 241,
    "decl": "GenContFract.convs_euler"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q83478",
@@ -4298,7 +4298,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 53,
+   "line": 56,
    "decl": "IsGalois"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I1",
@@ -4306,7 +4306,7 @@
      "db": "stacks",
      "comment": "'only if' part"}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 105,
+   "line": 108,
    "decl": "IsGalois.card_aut_eq_finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09DW",
@@ -4314,7 +4314,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 370,
+   "line": 373,
    "decl": "IsGalois.intermediateFieldEquivSubgroup"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0EXM",
@@ -4322,7 +4322,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 615,
+   "line": 618,
    "decl": "IsGalois.normalClosure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I1",
@@ -4330,7 +4330,7 @@
      "db": "stacks",
      "comment": "'if' part"}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 515,
+   "line": 518,
    "decl": "IsGalois.of_card_aut_eq_finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I3",
@@ -4338,7 +4338,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 90,
+   "line": 93,
    "decl": "IsGalois.of_fixed_field"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I2",
@@ -4346,7 +4346,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 148,
+   "line": 151,
    "decl": "IsGalois.tower_top_of_isGalois"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004X",
@@ -4831,7 +4831,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic",
-   "line": 145,
+   "line": 148,
    "decl": "Matrix.charpoly"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q178546",
@@ -5000,7 +5000,7 @@
      "db": "stacks",
      "comment": "(1) → (2)"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 222,
+   "line": 225,
    "decl": "Module.Flat.exists_factorization_of_apply_eq_zero_of_free"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/058D",
@@ -5008,7 +5008,7 @@
      "db": "stacks",
      "comment": "(1) → (4)"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 257,
+   "line": 260,
    "decl": "Module.Flat.exists_factorization_of_comp_eq_zero_of_free"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/058E",
@@ -5016,7 +5016,7 @@
      "db": "stacks",
      "comment": "only if"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 271,
+   "line": 274,
    "decl": "Module.Flat.exists_factorization_of_finitePresentation"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0539",
@@ -5032,7 +5032,7 @@
      "db": "stacks",
      "comment": "(1) ↔ (2)"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 198,
+   "line": 201,
    "decl": "Module.Flat.iff_forall_exists_factorization"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HK",
@@ -5040,7 +5040,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 170,
+   "line": 173,
    "decl": "Module.Flat.iff_forall_isTrivialRelation"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HK",
@@ -5048,7 +5048,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 178,
+   "line": 181,
    "decl": "Module.Flat.isTrivialRelation_of_sum_smul_eq_zero"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/058D",
@@ -5056,7 +5056,7 @@
      "db": "stacks",
      "comment": "(2) → (1)"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 210,
+   "line": 213,
    "decl": "Module.Flat.of_forall_exists_factorization"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HK",
@@ -5064,7 +5064,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 187,
+   "line": 190,
    "decl": "Module.Flat.of_forall_isTrivialRelation"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00NX",
@@ -5072,7 +5072,7 @@
      "db": "stacks",
      "comment": "(1) → (2)"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 285,
+   "line": 288,
    "decl": "Module.Flat.projective_of_finitePresentation"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HK",
@@ -5084,7 +5084,7 @@
      "db": "stacks",
      "comment": "(1) ↔ (2)"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 118,
+   "line": 121,
    "decl": "Module.Flat.tfae_equational_criterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FN",
@@ -5464,7 +5464,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.Chebyshev",
-   "line": 210,
+   "line": 213,
    "decl": "Nat.lcmUpto"},
   {"refs":
    [{"url": "https://oeis.org/A006530",
@@ -6149,7 +6149,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
-   "line": 127,
+   "line": 130,
    "decl": "Real.pi"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000011",
@@ -6932,7 +6932,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating",
-   "line": 71,
+   "line": 74,
    "decl": "alternatingGroup"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00LC",
@@ -6976,7 +6976,7 @@
      "db": "oeis",
      "comment": "denominators"}],
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 206,
+   "line": 210,
    "decl": "bernoulli"},
   {"refs":
    [{"url": "https://oeis.org/A027642",
@@ -6988,7 +6988,7 @@
      "db": "oeis",
      "comment": "numerators"}],
    "module": "Mathlib.NumberTheory.Bernoulli",
-   "line": 81,
+   "line": 85,
    "decl": "bernoulli'"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q91578938",
@@ -7503,7 +7503,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.Enumerative.Pentagonal.Basic",
-   "line": 33,
+   "line": 36,
    "decl": "pentagonal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HH",
@@ -7560,7 +7560,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.SeparableClosure",
-   "line": 81,
+   "line": 84,
    "decl": "separableClosure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0EXK",
@@ -7582,9 +7582,9 @@
    [{"url": "https://stacks.math.columbia.edu/tag/030K",
      "id": "030K",
      "db": "stacks",
-     "comment": "$E_{sep}/F$ is separable"}],
+     "comment": "$`E_{sep}/F` is separable"}],
    "module": "Mathlib.FieldTheory.SeparableClosure",
-   "line": 149,
+   "line": 152,
    "decl": "separableClosure.isSeparable"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q249748",
@@ -7600,7 +7600,7 @@
      "db": "stacks",
      "comment": "(1) => (3)"}],
    "module": "Mathlib.RingTheory.Trace.Basic",
-   "line": 498,
+   "line": 501,
    "decl": "traceForm_nondegenerate"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIL",
@@ -7608,7 +7608,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Trace.Basic",
-   "line": 503,
+   "line": 506,
    "decl": "traceForm_nondegenerate_tfae"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q833293",
@@ -7626,4 +7626,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "1aa856b703986242a10207e51d5797080ae4a2f0"}
+ "commit": "d5740e5bf84437b7abb3b9fab7f06410a2076985"}
