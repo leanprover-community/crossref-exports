@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T04:04:45Z",
+{"generated": "2026-12-17T05:11:32Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3695,7 +3695,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.Nilpotent",
-   "line": 232,
+   "line": 235,
    "decl": "Group.IsNilpotent"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q759832",
@@ -5652,7 +5652,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.SetTheory.Ordinal.Basic",
-   "line": 102,
+   "line": 105,
    "decl": "Ordinal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05N3",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "a04ee16d35176faa07f8c821fc2b080c15362ca5"}
+ "commit": "2190f2429b2d21f4ca15930557877aa937f294df"}
