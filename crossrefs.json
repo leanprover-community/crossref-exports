@@ -1,4 +1,4 @@
-{"generated": "2026-12-17T21:48:42Z",
+{"generated": "2026-12-18T07:26:06Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5320,7 +5320,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.CarmichaelNumber",
-   "line": 50,
+   "line": 49,
    "decl": "Nat.IsCarmichael"},
   {"refs":
    [{"url": "https://oeis.org/A001358",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 551,
    "decl": "trdeg_add_eq"}],
- "commit": "a9579791846fd8b9cadd516216c2092eeda99397"}
+ "commit": "3b07e5235b82bdc3bdd3ba8d83a603e1f25eb19e"}
