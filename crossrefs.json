@@ -1,4 +1,4 @@
-{"generated": "2026-12-19T07:13:48Z",
+{"generated": "2026-12-19T15:29:25Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -54,7 +54,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Hom.Defs",
-   "line": 149,
+   "line": 147,
    "decl": "AddMonoidHom"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q466109",
@@ -1868,7 +1868,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 244,
+   "line": 242,
    "decl": "CategoryTheory.Category"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001M",
@@ -1892,7 +1892,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 326,
+   "line": 324,
    "decl": "CategoryTheory.Epi"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2378,7 +2378,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Category.Basic",
-   "line": 333,
+   "line": 331,
    "decl": "CategoryTheory.Mono"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FFK",
@@ -5280,7 +5280,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Group.Hom.Defs",
-   "line": 376,
+   "line": 374,
    "decl": "MonoidHom"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "16c2a4882c89c3f1a81ad508c818a0c7c38b2c9f"}
+ "commit": "faa0b22392f787e3ca40a6be6e7a922e1bb4d34b"}
