@@ -1,4 +1,4 @@
-{"generated": "2026-12-18T14:09:11Z",
+{"generated": "2026-12-19T04:25:08Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5336,7 +5336,7 @@
      "db": "oeis",
      "comment": "cardinality"}],
    "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
-   "line": 218,
+   "line": 219,
    "decl": "Nat.Partition.distincts"},
   {"refs":
    [{"url": "https://oeis.org/A000009",
@@ -5344,7 +5344,7 @@
      "db": "oeis",
      "comment": "cardinality"}],
    "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
-   "line": 214,
+   "line": 215,
    "decl": "Nat.Partition.odds"},
   {"refs":
    [{"url": "https://oeis.org/A000396",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "64f16b30c083b0bf5620d32a9b6b0d76e5132262"}
+ "commit": "b9bef846a079e51f9962c51c2e0974e1acb1bf3f"}
