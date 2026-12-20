@@ -1,4 +1,4 @@
-{"generated": "2026-12-20T07:40:35Z",
+{"generated": "2026-12-20T14:54:24Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6277,7 +6277,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.AlgebraicTopology.Quasicategory.Basic",
-   "line": 40,
+   "line": 35,
    "decl": "SSet.Quasicategory"},
   {"refs":
    [{"url": "https://kerodon.net/tag/01BR",
@@ -6310,7 +6310,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.AlgebraicTopology.Quasicategory.Basic",
-   "line": 55,
+   "line": 50,
    "decl": "SSet.instQuasicategoryOfKanComplex"},
   {"refs":
    [{"url": "https://kerodon.net/tag/02MH",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "b58b1bd0f29d38fd0e1b14f92eef2939b71e09aa"}
+ "commit": "6174942a3eb82a0cae809731eeda21bf09eece8c"}
