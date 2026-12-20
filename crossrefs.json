@@ -1,4 +1,4 @@
-{"generated": "2026-12-19T15:29:25Z",
+{"generated": "2026-12-20T07:40:35Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -86,7 +86,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.Index",
-   "line": 54,
+   "line": 53,
    "decl": "AddSubgroup.index"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05GG",
@@ -142,7 +142,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Algebra.Equiv",
-   "line": 771,
+   "line": 770,
    "decl": "AlgEquiv.aut"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BME",
@@ -191,7 +191,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 309,
+   "line": 308,
    "decl": "Algebra.Extension.formallySmooth_iff_split_injection"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0561",
@@ -216,7 +216,7 @@
      "comment":
      "Also see 031J (6) for the equivalence with the definition given here."}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 70,
+   "line": 69,
    "decl": "Algebra.FormallySmooth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/031I",
@@ -224,7 +224,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 288,
+   "line": 287,
    "decl": "Algebra.FormallySmooth.iff_split_injection"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/031L",
@@ -537,7 +537,7 @@
      "comment":
      "In the stacks project, the definition of smooth is completely different, and tag\n<https://stacks.math.columbia.edu/tag/00TN> proves that their definition is equivalent to this."}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 539,
+   "line": 538,
    "decl": "Algebra.Smooth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00TP",
@@ -2492,7 +2492,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Triangulated.Subcategory",
-   "line": 280,
+   "line": 278,
    "decl": "CategoryTheory.ObjectProperty.extensionProduct_assoc"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FX2",
@@ -2500,7 +2500,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.CategoryTheory.Triangulated.Subcategory",
-   "line": 306,
+   "line": 304,
    "decl":
    "CategoryTheory.ObjectProperty.extensionProduct_retractClosure_retractClosure_le"},
   {"refs":
@@ -2517,7 +2517,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.CategoryTheory.Triangulated.Subcategory",
-   "line": 323,
+   "line": 321,
    "decl":
    "CategoryTheory.ObjectProperty.retractClosure_extensionProduct_retractClosure_retractClosure"},
   {"refs":
@@ -3058,7 +3058,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 671,
+   "line": 668,
    "decl": "CompletelyNormalSpace"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000012",
@@ -3290,7 +3290,7 @@
      "db": "stacks",
      "comment": "The Stacks entry proves profiniteness."}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 869,
+   "line": 866,
    "decl": "ConnectedComponents.t2"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1491995",
@@ -3447,7 +3447,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
-   "line": 114,
+   "line": 110,
    "decl": "EuclideanSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q847073",
@@ -3455,7 +3455,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
-   "line": 182,
+   "line": 178,
    "decl": "EuclideanSpace.dist_eq"},
   {"refs":
    [{"url": "https://oeis.org/A005843",
@@ -3631,7 +3631,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.FractionalIdeal.Basic",
-   "line": 86,
+   "line": 84,
    "decl": "FractionalIdeal"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000080",
@@ -3985,7 +3985,7 @@
      "comment":
      "The result is the definition of algebraically closedness in Stacks Project. This statement is 09GR (4) ⟹ (1)."}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 259,
+   "line": 258,
    "decl": "IntermediateField.eq_bot_of_isAlgClosed_of_isAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BMF",
@@ -4082,7 +4082,7 @@
      "db": "stacks",
      "comment": "The definition of `IsAlgClosed` in mathlib is 09GR (4)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 62,
+   "line": 61,
    "decl": "IsAlgClosed"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -4090,7 +4090,7 @@
      "db": "stacks",
      "comment": "(4) ⟹ (2)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 230,
+   "line": 229,
    "decl": "IsAlgClosed.degree_eq_one_of_irreducible"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -4098,7 +4098,7 @@
      "db": "stacks",
      "comment": "(4) ⟹ (3)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 78,
+   "line": 77,
    "decl": "IsAlgClosed.exists_root"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GU",
@@ -4106,7 +4106,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 364,
+   "line": 363,
    "decl": "IsAlgClosed.lift"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -4114,7 +4114,7 @@
      "db": "stacks",
      "comment": "(3) ⟹ (4)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 181,
+   "line": 180,
    "decl": "IsAlgClosed.of_exists_root"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GS",
@@ -4122,7 +4122,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 278,
+   "line": 277,
    "decl": "IsAlgClosure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GV",
@@ -4130,7 +4130,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 419,
+   "line": 418,
    "decl": "IsAlgClosure.equiv"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GC",
@@ -4242,7 +4242,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Coprime.Basic",
-   "line": 42,
+   "line": 41,
    "decl": "IsCoprime"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q245462",
@@ -4815,7 +4815,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Matrix.Defs",
-   "line": 56,
+   "line": 53,
    "decl": "Matrix"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q339011",
@@ -5608,7 +5608,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 515,
+   "line": 512,
    "decl": "NormalSpace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GA",
@@ -5660,7 +5660,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.SetTheory.Cardinal.Regular",
-   "line": 113,
+   "line": 112,
    "decl": "Ordinal.exists_lt_cof"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q311627",
@@ -5692,7 +5692,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Polish",
-   "line": 65,
+   "line": 63,
    "decl": "PolishSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q43260",
@@ -5764,7 +5764,7 @@
      "db": "stacks",
      "comment": "Predicate version"}],
    "module": "Mathlib.FieldTheory.SplittingField.IsSplittingField",
-   "line": 47,
+   "line": 45,
    "decl": "Polynomial.IsSplittingField"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09H1",
@@ -6157,7 +6157,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 79,
+   "line": 76,
    "decl": "RegularSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q205966",
@@ -6366,7 +6366,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Data.Set.Operations",
-   "line": 221,
+   "line": 219,
    "decl": "Set.prod"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01C6",
@@ -6390,7 +6390,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 89,
+   "line": 87,
    "decl": "SimpleGraph"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1060343",
@@ -6406,7 +6406,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
-   "line": 389,
+   "line": 387,
    "decl": "SimpleGraph.IsRegularOfDegree"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q45715",
@@ -6414,7 +6414,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 321,
+   "line": 319,
    "decl": "SimpleGraph.completeGraph"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000075",
@@ -6498,7 +6498,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.Index",
-   "line": 56,
+   "line": 55,
    "decl": "Subgroup.index"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q44382",
@@ -6616,7 +6616,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 408,
+   "line": 405,
    "decl": "T25Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000003",
@@ -6640,7 +6640,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 457,
+   "line": 454,
    "decl": "T3Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000007",
@@ -6648,7 +6648,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 632,
+   "line": 629,
    "decl": "T4Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000008",
@@ -6656,7 +6656,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Regular",
-   "line": 753,
+   "line": 750,
    "decl": "T5Space"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000067",
@@ -6850,7 +6850,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Connected.TotallyDisconnected",
-   "line": 51,
+   "line": 49,
    "decl": "TotallyDisconnectedSpace"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000048",
@@ -6858,7 +6858,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Connected.TotallyDisconnected",
-   "line": 218,
+   "line": 216,
    "decl": "TotallySeparatedSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q652446",
@@ -7184,7 +7184,7 @@
      "comment":
      "See also {url}`https://en.wikipedia.org/wiki/Zariski%27s_lemma`."}],
    "module": "Mathlib.RingTheory.Jacobson.Ring",
-   "line": 698,
+   "line": 696,
    "decl": "finite_of_finite_type_of_isJacobsonRing"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q875399",
@@ -7520,7 +7520,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.Primorial",
-   "line": 36,
+   "line": 35,
    "decl": "primorial"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G9",
@@ -7593,7 +7593,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
-   "line": 79,
+   "line": 78,
    "decl": "spectralRadius"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIL",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "faa0b22392f787e3ca40a6be6e7a922e1bb4d34b"}
+ "commit": "b58b1bd0f29d38fd0e1b14f92eef2939b71e09aa"}
