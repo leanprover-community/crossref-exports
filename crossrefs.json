@@ -1,4 +1,4 @@
-{"generated": "2026-12-20T14:54:24Z",
+{"generated": "2026-12-21T07:53:39Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5644,7 +5644,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.SetTheory.Cardinal.Cofinality.Basic",
-   "line": 35,
+   "line": 34,
    "decl": "Order.cof"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q191780",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "6174942a3eb82a0cae809731eeda21bf09eece8c"}
+ "commit": "a2decd5002348e48512ad340f0b87428a9b52097"}
