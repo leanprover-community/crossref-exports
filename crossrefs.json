@@ -1,4 +1,4 @@
-{"generated": "2026-12-22T11:14:38Z",
+{"generated": "2026-12-22T13:36:35Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6902,6 +6902,14 @@
    "line": 309,
    "decl": "WeaklyLocallyCompactSpace"},
   {"refs":
+   [{"url": "https://stacks.math.columbia.edu/tag/000C",
+     "id": "000C",
+     "db": "stacks",
+     "comment": ""}],
+   "module": "Mathlib.SetTheory.ZFC.VonNeumann",
+   "line": 85,
+   "decl": "ZFSet.exists_mem_vonNeumann"},
+  {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000050",
      "id": "P000050",
      "db": "pibase-topology",
@@ -7627,4 +7635,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "0754adfda7e5cf3b5191ba700c401f1040778420"}
+ "commit": "0e726c5d83e41ff15a740511dfe72a244a87f17c"}
