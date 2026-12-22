@@ -1,4 +1,4 @@
-{"generated": "2026-12-21T12:24:32Z",
+{"generated": "2026-12-22T01:09:41Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3355,7 +3355,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Geometry.Convex.Cone.Basic",
-   "line": 59,
+   "line": 69,
    "decl": "ConvexCone"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000057",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "1941f98e0c52598350dfd4a6ca19f4474c08df7e"}
+ "commit": "8d71e5b7cfb3337465fd1c54f9c10a14cca8400b"}
