@@ -1,4 +1,4 @@
-{"generated": "2026-12-22T01:09:41Z",
+{"generated": "2026-12-22T11:14:38Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -118,7 +118,7 @@
      "db": "stacks",
      "comment": "first part, see also 09FI"}],
    "module": "Mathlib.RingTheory.AdjoinRoot",
-   "line": 624,
+   "line": 619,
    "decl": "AdjoinRoot.instField"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q53875",
@@ -142,7 +142,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Algebra.Equiv",
-   "line": 770,
+   "line": 780,
    "decl": "AlgEquiv.aut"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BME",
@@ -183,7 +183,7 @@
      "db": "stacks",
      "comment": "(3) => (1)"}],
    "module": "Mathlib.RingTheory.Smooth.Fiber",
-   "line": 247,
+   "line": 246,
    "decl": "Algebra.Etale.of_formallyUnramified_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/031I",
@@ -199,7 +199,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.FinitePresentation",
-   "line": 208,
+   "line": 209,
    "decl": "Algebra.FinitePresentation.of_restrict_scalars_finitePresentation"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UQ",
@@ -264,7 +264,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.LocalizationAway",
-   "line": 201,
+   "line": 200,
    "decl": "Algebra.Generators.cotangentCompLocalizationAwayEquiv"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/07CF",
@@ -272,7 +272,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.Basis",
-   "line": 362,
+   "line": 363,
    "decl": "Algebra.Generators.exists_presentation_of_basis_cotangent"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/07CF",
@@ -280,7 +280,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.Basis",
-   "line": 413,
+   "line": 414,
    "decl": "Algebra.Generators.exists_presentation_of_free_cotangent"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/08JZ",
@@ -288,7 +288,7 @@
      "db": "stacks",
      "comment": "part of (1)"}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.LocalizationAway",
-   "line": 129,
+   "line": 128,
    "decl": "Algebra.Generators.liftBaseChange_injective_of_isLocalizationAway"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -424,7 +424,7 @@
      "db": "stacks",
      "comment": "part two"}],
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 478,
+   "line": 472,
    "decl": "Algebra.IsAlgebraic.tower_top"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GJ",
@@ -496,7 +496,7 @@
      "db": "stacks",
      "comment": "We require the whole fiber to be smooth instead"}],
    "module": "Mathlib.RingTheory.Smooth.Fiber",
-   "line": 194,
+   "line": 193,
    "decl": "Algebra.IsSmoothAt.of_formallySmooth_fiber"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030O",
@@ -537,7 +537,7 @@
      "comment":
      "In the stacks project, the definition of smooth is completely different, and tag\n<https://stacks.math.columbia.edu/tag/00TN> proves that their definition is equivalent to this."}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 538,
+   "line": 536,
    "decl": "Algebra.Smooth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00TP",
@@ -626,7 +626,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 668,
+   "line": 667,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q9",
@@ -634,7 +634,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 645,
+   "line": 644,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType_of_weaklyQuasiFiniteAt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UH",
@@ -651,7 +651,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Etale.QuasiFinite",
-   "line": 615,
+   "line": 610,
    "decl":
    "Algebra.exists_etale_completeOrthogonalIdempotents_forall_liesOver_eq"},
   {"refs":
@@ -660,7 +660,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Etale.QuasiFinite",
-   "line": 381,
+   "line": 377,
    "decl": "Algebra.exists_etale_isIdempotentElem_forall_liesOver_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UW",
@@ -700,7 +700,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 458,
+   "line": 457,
    "decl": "Algebra.not_isStronglyTranscendental_of_quasiFiniteAt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PM",
@@ -1065,7 +1065,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 607,
+   "line": 606,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.instIsIsoNormalizationPullbackOfSmooth"},
   {"refs":
@@ -3519,7 +3519,7 @@
      "db": "stacks",
      "comment": "`sepDegree` is defined as the right-hand side of 09HJ"}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
-   "line": 578,
+   "line": 579,
    "decl": "Field.finSepDegree_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HA",
@@ -3952,7 +3952,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
-   "line": 701,
+   "line": 702,
    "decl": "IntermediateField.FG"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FZ",
@@ -4146,7 +4146,7 @@
      "db": "stacks",
      "comment": "part one"}],
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 466,
+   "line": 460,
    "decl": "IsAlgebraic.tower_top"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00GW",
@@ -4450,7 +4450,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.LocalRing.RingHom.Basic",
-   "line": 76,
+   "line": 87,
    "decl": "IsLocalRing.local_hom_tfae"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1747745",
@@ -6450,7 +6450,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 677,
+   "line": 671,
    "decl": "Subalgebra.isField_of_algebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FD",
@@ -6915,7 +6915,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 357,
+   "line": 356,
    "decl":
    "_private.Mathlib.RingTheory.ZariskisMainTheorem.0.Algebra.not_isStronglyTranscendental_of_weaklyQuasiFiniteAt_of_isDomain_aux"},
   {"refs":
@@ -7084,7 +7084,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.NoetherNormalization",
-   "line": 289,
+   "line": 286,
    "decl": "exists_integral_inj_algHom_of_fg"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PV",
@@ -7092,7 +7092,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 196,
+   "line": 195,
    "decl":
    "exists_isIntegral_leadingCoeff_pow_smul_sub_of_isIntegralElem_of_mul_mem_range"},
   {"refs":
@@ -7101,7 +7101,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 183,
+   "line": 182,
    "decl": "exists_isIntegral_sub_of_isIntegralElem_of_mul_mem_range"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1119050",
@@ -7135,7 +7135,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 238,
+   "line": 237,
    "decl": "exists_leadingCoeff_pow_smul_mem_conductor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PY",
@@ -7143,7 +7143,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 269,
+   "line": 268,
    "decl": "exists_leadingCoeff_pow_smul_mem_radical_conductor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004W",
@@ -7184,7 +7184,7 @@
      "comment":
      "See also {url}`https://en.wikipedia.org/wiki/Zariski%27s_lemma`."}],
    "module": "Mathlib.RingTheory.Jacobson.Ring",
-   "line": 696,
+   "line": 694,
    "decl": "finite_of_finite_type_of_isJacobsonRing"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q875399",
@@ -7387,7 +7387,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 302,
+   "line": 301,
    "decl": "isStronglyTranscendental_mk_radical_conductor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030H",
@@ -7601,7 +7601,7 @@
      "db": "stacks",
      "comment": "(1) => (3)"}],
    "module": "Mathlib.RingTheory.Trace.Basic",
-   "line": 503,
+   "line": 504,
    "decl": "traceForm_nondegenerate"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIL",
@@ -7609,7 +7609,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Trace.Basic",
-   "line": 508,
+   "line": 509,
    "decl": "traceForm_nondegenerate_tfae"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q833293",
@@ -7627,4 +7627,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "8d71e5b7cfb3337465fd1c54f9c10a14cca8400b"}
+ "commit": "0754adfda7e5cf3b5191ba700c401f1040778420"}
