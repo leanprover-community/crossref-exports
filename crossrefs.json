@@ -1,4 +1,4 @@
-{"generated": "2026-12-22T16:41:59Z",
+{"generated": "2026-12-22T17:34:53Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6398,7 +6398,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
-   "line": 909,
+   "line": 993,
    "decl": "SimpleGraph.IsIndepSet"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q826467",
@@ -7635,4 +7635,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "2741061d8fc151ca30e4021ab1c3a648aa072b2f"}
+ "commit": "226e98fa94327c19223633ecca45c19f7585ba4c"}
