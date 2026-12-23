@@ -1,4 +1,4 @@
-{"generated": "2026-12-23T13:07:59Z",
+{"generated": "2026-12-23T14:26:15Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -2300,7 +2300,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback",
-   "line": 375,
+   "line": 387,
    "decl": "CategoryTheory.Limits.HasPullbacks"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/002F",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "4f242a27e1ba61f7fd7190c1c5a7137f8e00e307"}
+ "commit": "f43517a343d102a28b0695d05a6c71296dfd992f"}
