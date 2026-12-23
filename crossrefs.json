@@ -1,4 +1,4 @@
-{"generated": "2026-12-22T17:34:53Z",
+{"generated": "2026-12-23T00:21:33Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4896,7 +4896,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Fourier.LpSpace",
-   "line": 49,
+   "line": 53,
    "decl": "MeasureTheory.Lp.fourierTransformₗᵢ"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1227387",
@@ -7635,4 +7635,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "226e98fa94327c19223633ecca45c19f7585ba4c"}
+ "commit": "788cec44311d33059c33a64c5c1f032cd6768c64"}
