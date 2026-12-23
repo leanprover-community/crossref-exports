@@ -1,4 +1,4 @@
-{"generated": "2026-12-23T09:31:17Z",
+{"generated": "2026-12-23T13:07:59Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -813,7 +813,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Flat",
-   "line": 155,
+   "line": 157,
    "decl": "AlgebraicGeometry.Flat.epi_of_flat_of_surjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/06NC",
@@ -829,7 +829,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Flat",
-   "line": 122,
+   "line": 124,
    "decl": "AlgebraicGeometry.Flat.isQuotientMap_of_surjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04F1",
@@ -837,7 +837,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified",
-   "line": 193,
+   "line": 203,
    "decl": "AlgebraicGeometry.FormallyUnramified.hom_ext"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04XV",
@@ -845,7 +845,7 @@
      "db": "stacks",
      "comment": "(1) <=> (2)"}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 395,
+   "line": 396,
    "decl": "AlgebraicGeometry.IsClosedImmersion.iff_isProper_and_mono"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02LS",
@@ -853,7 +853,7 @@
      "db": "stacks",
      "comment": "(1) <=> (3)"}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 384,
+   "line": 385,
    "decl": "AlgebraicGeometry.IsFinite.iff_isProper_and_locallyQuasiFinite"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KJ",
@@ -861,7 +861,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Immersion",
-   "line": 196,
+   "line": 198,
    "decl": "AlgebraicGeometry.IsImmersion.instDiagonalScheme"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01OY",
@@ -885,7 +885,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 333,
+   "line": 334,
    "decl": "AlgebraicGeometry.IsProper.eq_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01W6",
@@ -893,7 +893,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Proper",
-   "line": 121,
+   "line": 122,
    "decl": "AlgebraicGeometry.IsProper.of_comp"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BX5",
@@ -901,7 +901,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 344,
+   "line": 345,
    "decl": "AlgebraicGeometry.IsProper.of_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01L0",
@@ -1039,7 +1039,7 @@
      "db": "stacks",
      "comment": "(1) => (3)"}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Finite",
-   "line": 208,
+   "line": 223,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.closedPoints_subset_preimage_closedPoints"},
   {"refs":
@@ -1048,7 +1048,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 207,
+   "line": 208,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.exists_isIso_morphismRestrict_toNormalization"},
   {"refs":
@@ -1065,7 +1065,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 606,
+   "line": 607,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.instIsIsoNormalizationPullbackOfSmooth"},
   {"refs":
@@ -1074,7 +1074,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 286,
+   "line": 287,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.instIsIsoToNormalizationOfIsIntegralHom"},
   {"refs":
@@ -1083,7 +1083,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 349,
+   "line": 350,
    "decl": "AlgebraicGeometry.Scheme.Hom.instIsReducedNormalization"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/054J",
@@ -1091,7 +1091,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation",
-   "line": 159,
+   "line": 168,
    "decl": "AlgebraicGeometry.Scheme.Hom.isConstructible_image"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/054I",
@@ -1099,7 +1099,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation",
-   "line": 166,
+   "line": 175,
    "decl": "AlgebraicGeometry.Scheme.Hom.isConstructible_preimage"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/054K",
@@ -1107,7 +1107,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation",
-   "line": 115,
+   "line": 123,
    "decl": "AlgebraicGeometry.Scheme.Hom.isLocallyConstructible_image"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04XU",
@@ -1115,7 +1115,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed",
-   "line": 157,
+   "line": 161,
    "decl": "AlgebraicGeometry.Scheme.Hom.isProperMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/035H",
@@ -1179,7 +1179,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Sites.Proetale",
-   "line": 96,
+   "line": 93,
    "decl": "AlgebraicGeometry.Scheme.ProEt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01RS",
@@ -1255,7 +1255,7 @@
      "comment":
      "Effective epimorphism part, for the fpqc covering by a single morphism."}],
    "module": "Mathlib.AlgebraicGeometry.Sites.Fpqc",
-   "line": 115,
+   "line": 111,
    "decl":
    "AlgebraicGeometry.Scheme.instEffectiveEpiOfQuasiCompactOfSurjectiveOfFlat"},
   {"refs":
@@ -1297,7 +1297,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Proper",
-   "line": 108,
+   "line": 109,
    "decl": "AlgebraicGeometry.UniversallyClosed.of_comp_of_isSeparated"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KF",
@@ -1313,7 +1313,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen",
-   "line": 141,
+   "line": 146,
    "decl": "AlgebraicGeometry.UniversallyOpen.of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KE",
@@ -1345,8 +1345,9 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.WeaklyEtale",
-   "line": 112,
-   "decl": "AlgebraicGeometry.WeaklyEtale.instHasOfPostcompPropertyScheme"},
+   "line": 110,
+   "decl":
+   "AlgebraicGeometry.WeaklyEtale.instHasOfPostcompPropertySchemeWeaklyEtale"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02I4",
      "id": "02I4",
@@ -1361,7 +1362,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FlatDescent",
-   "line": 134,
+   "line": 128,
    "decl":
    "AlgebraicGeometry.descendsAlong_isOpenImmersion_surjective_inf_flat_inf_quasicompact'"},
   {"refs":
@@ -1370,7 +1371,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FlatDescent",
-   "line": 94,
+   "line": 89,
    "decl":
    "AlgebraicGeometry.descendsAlong_isomorphisms_surjective_inf_flat_inf_quasicompact"},
   {"refs":
@@ -1379,7 +1380,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FlatDescent",
-   "line": 49,
+   "line": 47,
    "decl":
    "AlgebraicGeometry.descendsAlong_universallyClosed_surjective_inf_flat_inf_quasicompact"},
   {"refs":
@@ -1388,7 +1389,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FlatDescent",
-   "line": 86,
+   "line": 82,
    "decl":
    "AlgebraicGeometry.descendsAlong_universallyInjective_surjective_inf_flat_inf_quasicompact"},
   {"refs":
@@ -1397,7 +1398,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.FlatDescent",
-   "line": 67,
+   "line": 64,
    "decl":
    "AlgebraicGeometry.descendsAlong_universallyOpen_surjective_inf_flat_inf_quasicompact"},
   {"refs":
@@ -1406,7 +1407,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 426,
+   "line": 427,
    "decl":
    "AlgebraicGeometry.exists_finite_imageι_comp_morphismRestrict_of_finite_image_preimage"},
   {"refs":
@@ -1423,7 +1424,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ZariskisMainTheorem",
-   "line": 408,
+   "line": 409,
    "decl":
    "AlgebraicGeometry.exists_isFinite_morphismRestrict_of_finite_preimage_singleton"},
   {"refs":
@@ -1482,7 +1483,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Affine",
-   "line": 245,
+   "line": 251,
    "decl": "AlgebraicGeometry.isAffineHom_of_isInducing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01QF",
@@ -1490,7 +1491,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Affine",
-   "line": 108,
+   "line": 115,
    "decl": "AlgebraicGeometry.isAffine_of_isAffineOpen_basicOpen"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KM",
@@ -1498,7 +1499,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Separated",
-   "line": 275,
+   "line": 281,
    "decl": "AlgebraicGeometry.isClosedImmersion_equalizer_ι_left"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01K9",
@@ -1506,7 +1507,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact",
-   "line": 210,
+   "line": 215,
    "decl": "AlgebraicGeometry.isClosedMap_iff_specializingMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01TB",
@@ -1514,7 +1515,7 @@
      "db": "stacks",
      "comment": "(1) => (2)"}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Finite",
-   "line": 224,
+   "line": 239,
    "decl": "AlgebraicGeometry.isClosed_singleton_iff_locallyOfFiniteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BFD",
@@ -1531,7 +1532,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen",
-   "line": 104,
+   "line": 109,
    "decl": "AlgebraicGeometry.isOpenMap_of_generalizingMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/023Q",
@@ -1547,7 +1548,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Separated",
-   "line": 222,
+   "line": 228,
    "decl": "AlgebraicGeometry.isSeparated_of_injective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/022H",
@@ -1603,7 +1604,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.UniversallyInjective",
-   "line": 106,
+   "line": 109,
    "decl": "AlgebraicGeometry.tfae_universallyInjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030E",
@@ -7635,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "8f577d94ec3a7a6759392dbb2d8b1a6b1f2d002d"}
+ "commit": "4f242a27e1ba61f7fd7190c1c5a7137f8e00e307"}
