@@ -1,4 +1,4 @@
-{"generated": "2026-12-23T17:55:34Z",
+{"generated": "2026-12-24T11:12:23Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -1039,7 +1039,7 @@
      "db": "stacks",
      "comment": "(1) => (3)"}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Finite",
-   "line": 223,
+   "line": 215,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.closedPoints_subset_preimage_closedPoints"},
   {"refs":
@@ -1515,7 +1515,7 @@
      "db": "stacks",
      "comment": "(1) => (2)"}],
    "module": "Mathlib.AlgebraicGeometry.Morphisms.Finite",
-   "line": 239,
+   "line": 231,
    "decl": "AlgebraicGeometry.isClosed_singleton_iff_locallyOfFiniteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BFD",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "7b817fbca4936b5e33b9b2d471935995d224cd61"}
+ "commit": "18f1222d9de6829f92a5485b8d00dd4c4cab0776"}
