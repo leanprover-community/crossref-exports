@@ -1,4 +1,4 @@
-{"generated": "2026-12-24T11:12:23Z",
+{"generated": "2026-12-24T11:52:18Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -142,7 +142,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Algebra.Equiv",
-   "line": 780,
+   "line": 789,
    "decl": "AlgEquiv.aut"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BME",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "18f1222d9de6829f92a5485b8d00dd4c4cab0776"}
+ "commit": "972804a517bb1ebdedc06a3d53a5b01fa24a6bd0"}
