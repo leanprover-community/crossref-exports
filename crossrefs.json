@@ -1,4 +1,4 @@
-{"generated": "2026-12-24T11:52:18Z",
+{"generated": "2026-12-25T14:08:39Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6415,7 +6415,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 319,
+   "line": 320,
    "decl": "SimpleGraph.completeGraph"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000075",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "972804a517bb1ebdedc06a3d53a5b01fa24a6bd0"}
+ "commit": "b388042a3844422c2f0c29bb40a8c3c0595befce"}
