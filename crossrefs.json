@@ -1,4 +1,4 @@
-{"generated": "2026-12-25T14:08:39Z",
+{"generated": "2026-12-25T17:20:11Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5353,7 +5353,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.Divisors",
-   "line": 404,
+   "line": 403,
    "decl": "Nat.Perfect"},
   {"refs":
    [{"url": "https://oeis.org/A000040",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "b388042a3844422c2f0c29bb40a8c3c0595befce"}
+ "commit": "f4b6b3a598c72e64fff63b0d756066a4eec2abb1"}
