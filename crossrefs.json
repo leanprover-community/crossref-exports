@@ -1,4 +1,4 @@
-{"generated": "2026-12-25T19:15:29Z",
+{"generated": "2026-12-26T07:14:34Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -7412,7 +7412,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
-   "line": 431,
+   "line": 434,
    "decl": "linearIndependent_algHom_toLinearMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0CKL",
@@ -7610,7 +7610,7 @@
      "db": "stacks",
      "comment": "(1) => (3)"}],
    "module": "Mathlib.RingTheory.Trace.Basic",
-   "line": 504,
+   "line": 506,
    "decl": "traceForm_nondegenerate"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIL",
@@ -7618,7 +7618,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Trace.Basic",
-   "line": 509,
+   "line": 511,
    "decl": "traceForm_nondegenerate_tfae"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q833293",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "20f97da947f1055942d5ac9e6e5fffecedf102eb"}
+ "commit": "fdeb93c1dc8f70bbe8a2aec134896d56e6af739e"}
