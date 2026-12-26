@@ -1,4 +1,4 @@
-{"generated": "2026-12-26T07:14:34Z",
+{"generated": "2026-12-26T11:56:47Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3720,7 +3720,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Compactness.Lindelof",
-   "line": 700,
+   "line": 699,
    "decl": "HereditarilyLindelofSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q202906",
@@ -4688,7 +4688,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Compactness.Lindelof",
-   "line": 482,
+   "line": 481,
    "decl": "LindelofSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q837924",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "fdeb93c1dc8f70bbe8a2aec134896d56e6af739e"}
+ "commit": "59621f5dab2922323ababd77093347b78cb3cf76"}
