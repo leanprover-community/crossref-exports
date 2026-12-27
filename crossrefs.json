@@ -1,4 +1,4 @@
-{"generated": "2026-12-26T13:54:54Z",
+{"generated": "2026-12-27T15:20:36Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6383,7 +6383,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Compactness.SigmaCompact",
-   "line": 143,
+   "line": 155,
    "decl": "SigmaCompactSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q141488",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "28937b8d861110361b10e1743d8059f5ce64e728"}
+ "commit": "7add7c3c0f9542cc0b7111ba43b5473e48a228aa"}
