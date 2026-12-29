@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T21:38:09Z",
+{"generated": "2026-12-29T22:01:06Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -86,7 +86,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.Index",
-   "line": 53,
+   "line": 54,
    "decl": "AddSubgroup.index"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/05GG",
@@ -6531,7 +6531,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.Index",
-   "line": 55,
+   "line": 56,
    "decl": "Subgroup.index"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q44382",
@@ -7668,4 +7668,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "e713e6a3de8a8c25e5faec69ca0d3aaa72ce3151"}
+ "commit": "1a7f927bd93211555ac9094553dbfebea2bf8c4c"}
