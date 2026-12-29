@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T18:04:36Z",
+{"generated": "2026-12-29T21:38:09Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4018,7 +4018,7 @@
      "comment":
      "The result is the definition of algebraically closedness in Stacks Project. This statement is 09GR (4) ⟹ (1)."}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 258,
+   "line": 261,
    "decl": "IntermediateField.eq_bot_of_isAlgClosed_of_isAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BMF",
@@ -4123,7 +4123,7 @@
      "db": "stacks",
      "comment": "(4) ⟹ (2)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 229,
+   "line": 232,
    "decl": "IsAlgClosed.degree_eq_one_of_irreducible"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -4131,7 +4131,7 @@
      "db": "stacks",
      "comment": "(4) ⟹ (3)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 77,
+   "line": 80,
    "decl": "IsAlgClosed.exists_root"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GU",
@@ -4139,7 +4139,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 363,
+   "line": 366,
    "decl": "IsAlgClosed.lift"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GR",
@@ -4147,7 +4147,7 @@
      "db": "stacks",
      "comment": "(3) ⟹ (4)"}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 180,
+   "line": 183,
    "decl": "IsAlgClosed.of_exists_root"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GS",
@@ -4155,7 +4155,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 277,
+   "line": 280,
    "decl": "IsAlgClosure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GV",
@@ -4163,7 +4163,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
-   "line": 418,
+   "line": 421,
    "decl": "IsAlgClosure.equiv"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GC",
@@ -7668,4 +7668,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "1ec242ff1f2985edf9f585041ba9ac9e99269003"}
+ "commit": "e713e6a3de8a8c25e5faec69ca0d3aaa72ce3151"}
