@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T12:54:46Z",
+{"generated": "2026-12-29T14:10:40Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -1006,8 +1006,24 @@
      "comment":
      "(1), for arbitrary schemes and in the equivalent form of having\nisomorphic dense opens."}],
    "module": "Mathlib.AlgebraicGeometry.Birational.Birational",
-   "line": 194,
+   "line": 211,
    "decl": "AlgebraicGeometry.Scheme.Birational"},
+  {"refs":
+   [{"url": "https://stacks.math.columbia.edu/tag/0BAA",
+     "id": "0BAA",
+     "db": "stacks",
+     "comment": "(1) 'only if' part"}],
+   "module": "Mathlib.AlgebraicGeometry.Birational.BirationalMap",
+   "line": 192,
+   "decl": "AlgebraicGeometry.Scheme.BirationalMap.birational"},
+  {"refs":
+   [{"url": "https://stacks.math.columbia.edu/tag/0BAA",
+     "id": "0BAA",
+     "db": "stacks",
+     "comment": "(2) 'only if' part"}],
+   "module": "Mathlib.AlgebraicGeometry.Birational.BirationalMap",
+   "line": 200,
+   "decl": "AlgebraicGeometry.Scheme.BirationalMap.birationalOver"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0A20",
      "id": "0A20",
@@ -1015,7 +1031,7 @@
      "comment":
      "(2), for arbitrary schemes and in the equivalent form of\nhaving isomorphic dense opens."}],
    "module": "Mathlib.AlgebraicGeometry.Birational.Birational",
-   "line": 218,
+   "line": 235,
    "decl": "AlgebraicGeometry.Scheme.BirationalOver"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01LH",
@@ -1155,7 +1171,7 @@
      "db": "stacks",
      "comment": "(2) 'if' part"}],
    "module": "Mathlib.AlgebraicGeometry.Birational.BirationalMap",
-   "line": 163,
+   "line": 162,
    "decl": "AlgebraicGeometry.Scheme.PartialIso.isOver_toBirationalMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BAA",
@@ -1163,7 +1179,7 @@
      "db": "stacks",
      "comment": "(1) 'if' part"}],
    "module": "Mathlib.AlgebraicGeometry.Birational.BirationalMap",
-   "line": 150,
+   "line": 149,
    "decl": "AlgebraicGeometry.Scheme.PartialIso.toBirationalMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01RS",
@@ -1195,7 +1211,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Birational.Dominant",
-   "line": 70,
+   "line": 77,
    "decl": "AlgebraicGeometry.Scheme.RationalMap.IsDominant"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01RS",
@@ -1221,6 +1237,22 @@
    "module": "Mathlib.AlgebraicGeometry.Birational.RationalMap",
    "line": 600,
    "decl": "AlgebraicGeometry.Scheme.RationalMap.toPartialMap"},
+  {"refs":
+   [{"url": "https://stacks.math.columbia.edu/tag/0BAA",
+     "id": "0BAA",
+     "db": "stacks",
+     "comment": "(2)"}],
+   "module": "Mathlib.AlgebraicGeometry.Birational.BirationalMap",
+   "line": 210,
+   "decl": "AlgebraicGeometry.Scheme.birationalOver_iff_exists_birationalMap"},
+  {"refs":
+   [{"url": "https://stacks.math.columbia.edu/tag/0BAA",
+     "id": "0BAA",
+     "db": "stacks",
+     "comment": "(1)"}],
+   "module": "Mathlib.AlgebraicGeometry.Birational.BirationalMap",
+   "line": 206,
+   "decl": "AlgebraicGeometry.Scheme.birational_iff_nonempty_birationalMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01ZC",
      "id": "01ZC",
@@ -7636,4 +7668,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "54d3d9f19a9be2b9ea1ba2f68641b31bd029fdb1"}
+ "commit": "46fba80fd27fcc09d29daba525408214d185e7ea"}
