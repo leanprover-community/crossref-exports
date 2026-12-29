@@ -1,4 +1,4 @@
-{"generated": "2026-12-28T01:10:23Z",
+{"generated": "2026-12-29T09:47:53Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -296,7 +296,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 561,
+   "line": 558,
    "decl": "Algebra.H1Cotangent.exact_liftBaseChange_map_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -304,7 +304,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 546,
+   "line": 543,
    "decl": "Algebra.H1Cotangent.exact_map_δ"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -312,7 +312,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 554,
+   "line": 551,
    "decl": "Algebra.H1Cotangent.exact_δ_mapBaseChange"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HV",
@@ -440,7 +440,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Unramified.LocalStructure",
-   "line": 374,
+   "line": 373,
    "decl": "Algebra.IsEtaleAt.exists_isStandardEtale"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030T",
@@ -472,7 +472,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 840,
+   "line": 837,
    "decl": "Algebra.IsSeparable.trans"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030O",
@@ -586,7 +586,7 @@
      "comment":
      "Note that the Stacks project has a different definition of unramified, and tag\n<https://stacks.math.columbia.edu/tag/00UU> shows that their definition is the same as this one."}],
    "module": "Mathlib.RingTheory.Unramified.Basic",
-   "line": 358,
+   "line": 357,
    "decl": "Algebra.Unramified"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/092B",
@@ -642,7 +642,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Polynomial.UniversalFactorizationRing",
-   "line": 681,
+   "line": 680,
    "decl":
    "Algebra.exists_etale_bijective_residueFieldMap_and_map_eq_mul_and_isCoprime"},
   {"refs":
@@ -651,7 +651,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Etale.QuasiFinite",
-   "line": 605,
+   "line": 604,
    "decl":
    "Algebra.exists_etale_completeOrthogonalIdempotents_forall_liesOver_eq"},
   {"refs":
@@ -885,7 +885,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 334,
+   "line": 331,
    "decl": "AlgebraicGeometry.IsProper.eq_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01W6",
@@ -901,7 +901,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 345,
+   "line": 342,
    "decl": "AlgebraicGeometry.IsProper.of_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01L0",
@@ -909,7 +909,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 249,
+   "line": 246,
    "decl": "AlgebraicGeometry.IsSeparated.of_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KZ",
@@ -917,7 +917,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 277,
+   "line": 274,
    "decl": "AlgebraicGeometry.IsSeparated.valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00FB",
@@ -1065,7 +1065,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 607,
+   "line": 604,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.instIsIsoNormalizationPullbackOfSmooth"},
   {"refs":
@@ -1074,7 +1074,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 287,
+   "line": 285,
    "decl":
    "AlgebraicGeometry.Scheme.Hom.instIsIsoToNormalizationOfIsIntegralHom"},
   {"refs":
@@ -1083,7 +1083,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 350,
+   "line": 348,
    "decl": "AlgebraicGeometry.Scheme.Hom.instIsReducedNormalization"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/054J",
@@ -1123,7 +1123,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.Normalization",
-   "line": 124,
+   "line": 122,
    "decl": "AlgebraicGeometry.Scheme.Hom.normalization"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01P6",
@@ -1289,7 +1289,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 234,
+   "line": 231,
    "decl": "AlgebraicGeometry.UniversallyClosed.eq_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01W6",
@@ -1305,7 +1305,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 240,
+   "line": 237,
    "decl": "AlgebraicGeometry.UniversallyClosed.of_valuativeCriterion"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01UA",
@@ -1321,7 +1321,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.ValuativeCriterion",
-   "line": 220,
+   "line": 217,
    "decl": "AlgebraicGeometry.ValuativeCriterion.Existence.eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/01KE",
@@ -1588,7 +1588,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.AlgebraicGeometry.SpreadingOut",
-   "line": 343,
+   "line": 342,
    "decl": "AlgebraicGeometry.spread_out_of_isGermInjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BX6",
@@ -1809,7 +1809,7 @@
      "comment":
      "The Stacks project uses this characterisation at the definition of an abelian category."}],
    "module": "Mathlib.CategoryTheory.Abelian.Basic",
-   "line": 258,
+   "line": 252,
    "decl": "CategoryTheory.Abelian.ofCoimageImageComparisonIsIso"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0037",
@@ -2878,7 +2878,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Abelian.Transfer",
-   "line": 91,
+   "line": 89,
    "decl": "CategoryTheory.abelianOfAdjunction"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001P",
@@ -3520,7 +3520,7 @@
      "db": "stacks",
      "comment": "`sepDegree` is defined as the right-hand side of 09HJ"}],
    "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
-   "line": 578,
+   "line": 577,
    "decl": "Field.finSepDegree_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HA",
@@ -3528,7 +3528,7 @@
      "db": "stacks",
      "comment": "The equality condition"}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 779,
+   "line": 777,
    "decl": "Field.finSepDegree_eq_finrank_iff"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HJ",
@@ -3544,7 +3544,7 @@
      "db": "stacks",
      "comment": "The inequality"}],
    "module": "Mathlib.FieldTheory.SeparableDegree",
-   "line": 747,
+   "line": 745,
    "decl": "Field.finSepDegree_le_finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HK",
@@ -4969,7 +4969,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Finiteness.Finsupp",
-   "line": 155,
+   "line": 152,
    "decl": "Module.Finite.of_exact"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0519",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "b7808c32e98265187e4a9da8ff7380cebbf94efc"}
+ "commit": "9ea3fb4d55a20782dd12b73242e61161e2b12c2c"}
