@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T12:41:39Z",
+{"generated": "2026-12-29T12:54:46Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -1620,7 +1620,7 @@
      "db": "oeis",
      "comment": "the sequence skips `n = 0`"}],
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Misc",
-   "line": 328,
+   "line": 339,
    "decl": "ArithmeticFunction.cardDistinctFactors"},
   {"refs":
    [{"url": "https://oeis.org/A001222",
@@ -1628,7 +1628,7 @@
      "db": "oeis",
      "comment": "the sequence skips `n = 0`"}],
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Misc",
-   "line": 261,
+   "line": 272,
    "decl": "ArithmeticFunction.cardFactors"},
   {"refs":
    [{"url": "https://oeis.org/A002322",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "1b94e11c8577fe24468eb2b8bf2ae6ae797cb4ff"}
+ "commit": "54d3d9f19a9be2b9ea1ba2f68641b31bd029fdb1"}
