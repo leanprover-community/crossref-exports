@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T22:01:06Z",
+{"generated": "2026-12-29T22:51:20Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -2237,7 +2237,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.IsConnected",
-   "line": 79,
+   "line": 80,
    "decl": "CategoryTheory.IsConnected"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/002V",
@@ -6891,7 +6891,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Connected.TotallyDisconnected",
-   "line": 216,
+   "line": 223,
    "decl": "TotallySeparatedSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q652446",
@@ -7668,4 +7668,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "1a7f927bd93211555ac9094553dbfebea2bf8c4c"}
+ "commit": "961ef0d01c0bdc178be062fa0df84459b24b33eb"}
