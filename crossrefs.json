@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T09:47:53Z",
+{"generated": "2026-12-29T10:34:21Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -2764,7 +2764,7 @@
      "db": "stacks",
      "comment": "(2)"}],
    "module": "Mathlib.CategoryTheory.Sites.Descent.IsPrestack",
-   "line": 159,
+   "line": 158,
    "decl": "CategoryTheory.Pseudofunctor.IsPrestack"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/026F",
@@ -7636,4 +7636,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "9ea3fb4d55a20782dd12b73242e61161e2b12c2c"}
+ "commit": "2fafe2cd20c8b2fdc7a3ee4165e453877b664a22"}
