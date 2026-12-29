@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T16:02:37Z",
+{"generated": "2026-12-29T18:04:36Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6102,7 +6102,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Separation.Basic",
-   "line": 957,
+   "line": 963,
    "decl": "R1Space"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FR",
@@ -7668,4 +7668,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "8d19eae589817ec2b0ca60d99a44f54e99be7b3c"}
+ "commit": "1ec242ff1f2985edf9f585041ba9ac9e99269003"}
