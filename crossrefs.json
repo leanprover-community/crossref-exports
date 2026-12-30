@@ -1,4 +1,4 @@
-{"generated": "2026-12-30T04:10:24Z",
+{"generated": "2026-12-30T13:50:04Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -2221,7 +2221,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Presentable.Directed",
-   "line": 526,
+   "line": 527,
    "decl": "CategoryTheory.IsCardinalFiltered.exists_cardinal_directed"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04AZ",
@@ -2253,7 +2253,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Presentable.Directed",
-   "line": 542,
+   "line": 543,
    "decl": "CategoryTheory.IsFiltered.exists_directed"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/079B",
@@ -7344,7 +7344,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.PicardGroup",
-   "line": 890,
+   "line": 889,
    "decl": "instSubsingletonPicOfIsDomainOfIsGCDMonoid"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q77613467",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "a08366fb275dcfccc763fbf1d66b2f88317d3398"}
+ "commit": "7a07c73274307ad6f6e5fbe77473aff39c61b330"}
