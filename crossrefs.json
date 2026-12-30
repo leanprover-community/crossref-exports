@@ -1,4 +1,4 @@
-{"generated": "2026-12-30T00:19:46Z",
+{"generated": "2026-12-30T04:10:24Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3715,6 +3715,14 @@
    "line": 238,
    "decl": "GenContFract.convs_euler"},
   {"refs":
+   [{"url": "https://www.wikidata.org/wiki/Q994399",
+     "id": "Q994399",
+     "db": "wikidata",
+     "comment": ""}],
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 59,
+   "decl": "Geometry.SimplicialComplex"},
+  {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q83478",
      "id": "Q83478",
      "db": "wikidata",
@@ -4875,6 +4883,14 @@
    "line": 62,
    "decl": "Matrix.det"},
   {"refs":
+   [{"url": "https://www.wikidata.org/wiki/Q332791",
+     "id": "Q332791",
+     "db": "wikidata",
+     "comment": ""}],
+   "module": "Mathlib.Data.Matrix.Diagonal",
+   "line": 49,
+   "decl": "Matrix.diagonal"},
+  {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q936434",
      "id": "Q936434",
      "db": "wikidata",
@@ -5332,6 +5348,14 @@
    "line": 273,
    "decl": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group"},
   {"refs":
+   [{"url": "https://www.wikidata.org/wiki/Q1474074",
+     "id": "Q1474074",
+     "db": "wikidata",
+     "comment": ""}],
+   "module": "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+   "line": 47,
+   "decl": "MvPolynomial.IsHomogeneous"},
+  {"refs":
    [{"url": "https://oeis.org/A005101",
      "id": "A005101",
      "db": "oeis",
@@ -5719,6 +5743,14 @@
    "module": "Mathlib.Topology.Separation.GDelta",
    "line": 65,
    "decl": "PerfectlyNormalSpace"},
+  {"refs":
+   [{"url": "https://www.wikidata.org/wiki/Q1070472",
+     "id": "Q1070472",
+     "db": "wikidata",
+     "comment": ""}],
+   "module": "Mathlib.Topology.Constructions",
+   "line": 66,
+   "decl": "Pi.topologicalSpace"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000116",
      "id": "P000116",
@@ -6423,7 +6455,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 87,
+   "line": 88,
    "decl": "SimpleGraph"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1060343",
@@ -6442,13 +6474,29 @@
    "line": 387,
    "decl": "SimpleGraph.IsRegularOfDegree"},
   {"refs":
+   [{"url": "https://www.wikidata.org/wiki/Q24743362",
+     "id": "Q24743362",
+     "db": "wikidata",
+     "comment": ""}],
+   "module": "Mathlib.Combinatorics.SimpleGraph.Subgraph",
+   "line": 1211,
+   "decl": "SimpleGraph.Subgraph.induce"},
+  {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q45715",
      "id": "Q45715",
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 320,
+   "line": 321,
    "decl": "SimpleGraph.completeGraph"},
+  {"refs":
+   [{"url": "https://www.wikidata.org/wiki/Q124247109",
+     "id": "Q124247109",
+     "db": "wikidata",
+     "comment": ""}],
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 474,
+   "decl": "SimpleGraph.edgeSet"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000075",
      "id": "P000075",
@@ -7597,6 +7645,14 @@
    "decl":
    "ringKrullDim_quotient_span_singleton_succ_eq_ringKrullDim_of_mem_nonZeroDivisors"},
   {"refs":
+   [{"url": "https://www.wikidata.org/wiki/Q166154",
+     "id": "Q166154",
+     "db": "wikidata",
+     "comment": ""}],
+   "module": "Mathlib.Analysis.Convex.Segment",
+   "line": 53,
+   "decl": "segment"},
+  {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HC",
      "id": "09HC",
      "db": "stacks",
@@ -7668,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "a263b07c318ecac0ee0f8d8d6b6822a72c058fb8"}
+ "commit": "a08366fb275dcfccc763fbf1d66b2f88317d3398"}
