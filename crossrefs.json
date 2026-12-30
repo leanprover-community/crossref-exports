@@ -1,4 +1,4 @@
-{"generated": "2026-12-30T14:36:12Z",
+{"generated": "2026-12-30T22:13:04Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6487,7 +6487,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 321,
+   "line": 323,
    "decl": "SimpleGraph.completeGraph"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q124247109",
@@ -6495,7 +6495,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
-   "line": 474,
+   "line": 476,
    "decl": "SimpleGraph.edgeSet"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000075",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "dc9f283a69ca34dc8a371dc1d4b94178feb1ad17"}
+ "commit": "8f3a99f510e118ab862ff49eaead594f31096543"}
