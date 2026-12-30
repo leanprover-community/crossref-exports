@@ -1,4 +1,4 @@
-{"generated": "2026-12-29T22:51:20Z",
+{"generated": "2026-12-30T00:19:46Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -1744,7 +1744,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
-   "line": 113,
+   "line": 114,
    "decl": "BorelSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q96373820",
@@ -2854,7 +2854,7 @@
      "db": "kerodon",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor",
-   "line": 42,
+   "line": 41,
    "decl": "CategoryTheory.StrictPseudofunctor"},
   {"refs":
    [{"url": "https://kerodon.net/tag/008R",
@@ -3648,7 +3648,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Bases",
-   "line": 721,
+   "line": 715,
    "decl": "FirstCountableTopology"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I3",
@@ -3752,7 +3752,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Compactness.Lindelof",
-   "line": 699,
+   "line": 700,
    "decl": "HereditarilyLindelofSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q202906",
@@ -4720,7 +4720,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Compactness.Lindelof",
-   "line": 481,
+   "line": 507,
    "decl": "LindelofSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q837924",
@@ -6375,7 +6375,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Bases",
-   "line": 796,
+   "line": 790,
    "decl": "SecondCountableTopology"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000020",
@@ -6803,7 +6803,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Bases",
-   "line": 348,
+   "line": 342,
    "decl": "TopologicalSpace.SeparableSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q660730",
@@ -7668,4 +7668,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "961ef0d01c0bdc178be062fa0df84459b24b33eb"}
+ "commit": "a263b07c318ecac0ee0f8d8d6b6822a72c058fb8"}
