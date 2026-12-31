@@ -1,4 +1,4 @@
-{"generated": "2026-12-30T22:13:04Z",
+{"generated": "2026-12-31T03:24:01Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4712,7 +4712,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Order.RelClasses",
-   "line": 272,
+   "line": 273,
    "decl": "IsWellOrder"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/005U",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "8f3a99f510e118ab862ff49eaead594f31096543"}
+ "commit": "26e7c1b6841bb3956480fe6c428a47a9c96c5b7f"}
