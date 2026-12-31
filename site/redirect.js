@@ -4,9 +4,11 @@
  * Reads `db` and `id` from the query string and the view from the URL fragment
  * (`#doc` or `#src`, defaulting to `doc`), looks up the matching Mathlib
  * declaration(s) in the cross-reference index, then either:
- *   - 1 match  -> redirects to the mathlib4_docs `/find` page for that decl,
- *   - >1 match -> renders a disambiguation list (e.g. additive/multiplicative
- *                 twins that share a single external id), or
+ *   - exactly 1 non-negated match (and any number of negated ones)
+ *                 -> redirects to the mathlib4_docs `/find` page for that decl,
+ *   - >1 non-negated match (e.g. additive/multiplicative twins that share a
+ *     single external id), or negated matches only
+ *                 -> renders a list, marking the negated matches, or
  *   - 0 match / bad input -> renders a "not found" message.
  *
  * With no `db`/`id` at all the static landing content is left in place, so the
@@ -54,18 +56,24 @@ function renderNotFound(message, detail) {
   );
 }
 
-function renderDisambiguation(db, id, decls) {
-  const items = decls
+function renderDisambiguation(db, id, refs) {
+  const items = refs
     .map(
-      (decl) =>
-        `<li><a href="${findUrl(decl)}">${escapeHtml(decl)}</a> ` +
+      ({ decl, negated }) =>
+        `<li>${negated ? "negation of " : ""}` +
+        `<a href="${findUrl(decl)}">${escapeHtml(decl)}</a> ` +
         `<a class="alt" href="${findUrl(decl, otherView)}">(${otherView})</a></li>`
     )
     .join("");
+  const ref = `<code>${escapeHtml(db)}</code> id <code>${escapeHtml(id)}</code>`;
+  const onlyNegated = refs.every(({ negated }) => negated);
   render(
-    `<h1>Multiple declarations</h1>` +
-      `<p><code>${escapeHtml(db)}</code> id <code>${escapeHtml(id)}</code> ` +
-      `is referenced by several Mathlib declarations. Pick one:</p>` +
+    `<h1>${onlyNegated ? "Negation only" : "Multiple declarations"}</h1>` +
+      `<p>` +
+      (onlyNegated
+        ? `Mathlib has no declaration for ${ref}, but it is equivalent to the:`
+        : `${ref} is referenced by several Mathlib declarations. Pick one:`) +
+      `</p>` +
       `<ul class="decls">${items}</ul>`
   );
 }
@@ -99,16 +107,20 @@ async function main() {
     return;
   }
 
-  const decls = (index[db] && index[db][id]) || [];
-  if (decls.length === 0) {
+  // Bare strings are ordinary references; negated ones are `{decl, negated}`.
+  const refs = ((index[db] && index[db][id]) || []).map((ref) =>
+    typeof ref === "string" ? { decl: ref, negated: false } : ref
+  );
+  const positive = refs.filter(({ negated }) => !negated);
+  if (refs.length === 0) {
     renderNotFound(
       `No Mathlib declaration is tagged with <code>${escapeHtml(db)}</code> id ` +
         `<code>${escapeHtml(id)}</code>.`
     );
-  } else if (decls.length === 1) {
-    window.location.replace(findUrl(decls[0]));
+  } else if (positive.length === 1) {
+    window.location.replace(findUrl(positive[0].decl));
   } else {
-    renderDisambiguation(db, id, decls);
+    renderDisambiguation(db, id, refs);
   }
 }
 

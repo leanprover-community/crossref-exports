@@ -7,6 +7,10 @@ of Mathlib declarations that reference that id::
 
     {"wikidata": {"Q83478": ["AddGroup", "Group"]}, "stacks": {...}, ...}
 
+A declaration that formalizes the *negation* of an entry (``"negated": true`` in
+``crossrefs.json``) is stored as ``{"decl": "PerfectSpace", "negated": true}``
+instead of a bare string.
+
 Most ids map to a single declaration; some (e.g. additive/multiplicative twins)
 map to several, which the redirect page turns into a disambiguation list.
 
@@ -26,17 +30,25 @@ DATA_NAME = "crossrefs.bmp"
 
 
 def build_index(data):
-    """Reverse crossrefs.json into ``{db: {id: [decl, ...]}}``."""
+    """Reverse crossrefs.json into ``{db: {id: [decl, ...]}}``.
+
+    Non-negated references come first; see the module docstring for the format.
+    """
     index = {}
     for entry in data["entries"]:
         decl = entry["decl"]
         for ref in entry["refs"]:
-            decls = index.setdefault(ref["db"], {}).setdefault(ref["id"], [])
-            if decl not in decls:
-                decls.append(decl)
+            decls = index.setdefault(ref["db"], {}).setdefault(ref["id"], set())
+            decls.add((ref.get("negated", False), decl))
     # Sort everything for deterministic output (stable diffs, reproducible builds).
     return {
-        db: {rid: sorted(decls) for rid, decls in sorted(ids.items())}
+        db: {
+            rid: [
+                {"decl": decl, "negated": True} if negated else decl
+                for negated, decl in sorted(decls)
+            ]
+            for rid, decls in sorted(ids.items())
+        }
         for db, ids in sorted(index.items())
     }
 
