@@ -1,4 +1,4 @@
-{"generated": "2026-12-31T18:14:00Z",
+{"generated": "2026-12-31T18:57:38Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4736,7 +4736,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.BilinearMap",
-   "line": 544,
+   "line": 543,
    "decl": "LinearMap.BilinForm"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q190546",
@@ -4744,7 +4744,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
-   "line": 849,
+   "line": 848,
    "decl": "LinearMap.BilinForm.apply_mul_apply_le_of_forall_zero_le"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q364089",
@@ -5200,7 +5200,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.LocalRing.Module",
-   "line": 418,
+   "line": 417,
    "decl": "Module.free_of_flat_of_finrank_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00NZ",
@@ -5216,7 +5216,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.LocalRing.Module",
-   "line": 391,
+   "line": 390,
    "decl": "Module.nonempty_basis_of_flat_of_finrank_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G3",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "418724f1322c218e1186591ad917142d94ca12dd"}
+ "commit": "48d928c0bfc5042bf13dd5ed29abf95561aa840b"}
