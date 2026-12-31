@@ -1,4 +1,4 @@
-{"generated": "2026-12-31T17:12:49Z",
+{"generated": "2026-12-31T18:14:00Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6523,7 +6523,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
-   "line": 83,
+   "line": 96,
    "decl": "StandardBorelSpace"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BID",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "a202af4ca1f4488cb66257ae5a6de97d5758dd35"}
+ "commit": "418724f1322c218e1186591ad917142d94ca12dd"}
