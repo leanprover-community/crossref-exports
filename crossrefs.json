@@ -1,4 +1,4 @@
-{"generated": "2026-12-31T03:24:01Z",
+{"generated": "2026-12-31T10:31:49Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -150,7 +150,7 @@
      "db": "stacks",
      "comment": "Part 2"}],
    "module": "Mathlib.FieldTheory.Normal.Basic",
-   "line": 188,
+   "line": 184,
    "decl": "AlgHom.liftNormal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BME",
@@ -464,7 +464,7 @@
      "db": "stacks",
      "comment": "third part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 559,
+   "line": 557,
    "decl": "Algebra.IsSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HB",
@@ -537,7 +537,7 @@
      "comment":
      "In the stacks project, the definition of smooth is completely different, and tag\n<https://stacks.math.columbia.edu/tag/00TN> proves that their definition is equivalent to this."}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 533,
+   "line": 532,
    "decl": "Algebra.Smooth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00TP",
@@ -684,7 +684,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 642,
+   "line": 640,
    "decl": "Algebra.isSeparable_tower_top_of_isSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIF",
@@ -692,7 +692,7 @@
      "db": "stacks",
      "comment": "Norm"}],
    "module": "Mathlib.RingTheory.Norm.Defs",
-   "line": 55,
+   "line": 54,
    "decl": "Algebra.norm"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q2",
@@ -2934,7 +2934,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 354,
+   "line": 351,
    "decl": "CategoryTheory.epi_iff_surjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0FCF",
@@ -2958,7 +2958,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 328,
+   "line": 325,
    "decl": "CategoryTheory.mono_iff_injective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/003C",
@@ -2966,7 +2966,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 336,
+   "line": 333,
    "decl": "CategoryTheory.ofHom_epi_iff_surjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/003C",
@@ -2974,7 +2974,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Types.Basic",
-   "line": 315,
+   "line": 312,
    "decl": "CategoryTheory.ofHom_mono_iff_injective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001K",
@@ -3929,7 +3929,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Ideal.Operations",
-   "line": 1050,
+   "line": 1048,
    "decl": "Ideal.subset_union_prime"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/04PT",
@@ -4347,7 +4347,7 @@
      "db": "stacks",
      "comment": "'only if' part"}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 105,
+   "line": 103,
    "decl": "IsGalois.card_aut_eq_finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09DW",
@@ -4355,7 +4355,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 370,
+   "line": 368,
    "decl": "IsGalois.intermediateFieldEquivSubgroup"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0EXM",
@@ -4363,7 +4363,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 612,
+   "line": 609,
    "decl": "IsGalois.normalClosure"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I1",
@@ -4371,7 +4371,7 @@
      "db": "stacks",
      "comment": "'if' part"}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 512,
+   "line": 510,
    "decl": "IsGalois.of_card_aut_eq_finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I3",
@@ -4379,7 +4379,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 90,
+   "line": 88,
    "decl": "IsGalois.of_fixed_field"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09I2",
@@ -4387,7 +4387,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.Galois.Basic",
-   "line": 148,
+   "line": 146,
    "decl": "IsGalois.tower_top_of_isGalois"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004X",
@@ -4507,7 +4507,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Noetherian.Defs",
-   "line": 187,
+   "line": 186,
    "decl": "IsNoetherianRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00L0",
@@ -4628,7 +4628,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 549,
+   "line": 547,
    "decl": "IsSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09H2",
@@ -4636,7 +4636,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 634,
+   "line": 632,
    "decl": "IsSeparable.tower_top"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q571124",
@@ -4744,7 +4744,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
-   "line": 844,
+   "line": 843,
    "decl": "LinearMap.BilinForm.apply_mul_apply_le_of_forall_zero_le"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q364089",
@@ -4816,7 +4816,7 @@
      "db": "pibase-topology",
      "comment": ""}],
    "module": "Mathlib.Topology.Connected.LocallyConnected",
-   "line": 36,
+   "line": 35,
    "decl": "LocallyConnectedSpace"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000225",
@@ -4993,7 +4993,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.MetricSpace.Defs",
-   "line": 72,
+   "line": 71,
    "decl": "MetricSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q189569",
@@ -5025,7 +5025,7 @@
      "db": "stacks",
      "comment": "(3)"}],
    "module": "Mathlib.RingTheory.Finiteness.Basic",
-   "line": 246,
+   "line": 245,
    "decl": "Module.Finite.of_surjective"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G5",
@@ -5421,7 +5421,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Data.Nat.Prime.Defs",
-   "line": 42,
+   "line": 40,
    "decl": "Nat.Prime"},
   {"refs":
    [{"url": "https://oeis.org/A005835",
@@ -5537,7 +5537,7 @@
      "db": "oeis",
      "comment": "the sequence skips `n = 0` which is a junk value"}],
    "module": "Mathlib.Data.Nat.Prime.Defs",
-   "line": 222,
+   "line": 220,
    "decl": "Nat.minFac"},
   {"refs":
    [{"url": "https://oeis.org/A059481",
@@ -5878,7 +5878,7 @@
      "comment":
      "Here we only require `f` splits instead of `K` is algebraically closed."}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 464,
+   "line": 462,
    "decl": "Polynomial.nodup_aroots_iff_of_splits"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1003025",
@@ -6106,7 +6106,7 @@
      "comment":
      "Iff form of (2). Note that Stacks doesn't define quasi-separated spaces."}],
    "module": "Mathlib.Topology.Constructible",
-   "line": 335,
+   "line": 334,
    "decl": "QuasiSeparatedSpace.isRetrocompact_iff_isCompact"},
   {"refs":
    [{"url": "https://topology.pi-base.org/properties/P000192",
@@ -6158,7 +6158,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.RatFunc.Basic",
-   "line": 474,
+   "line": 470,
    "decl": "RatFunc.instField"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q12916",
@@ -6531,7 +6531,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Algebraic.Basic",
-   "line": 670,
+   "line": 668,
    "decl": "Subalgebra.isField_of_algebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FD",
@@ -6587,7 +6587,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.Span.Defs",
-   "line": 50,
+   "line": 49,
    "decl": "Submodule.IsPrincipal"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00DV",
@@ -6907,7 +6907,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Topology.Constructible",
-   "line": 377,
+   "line": 376,
    "decl": "Topology.IsLocallyConstructible"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q30704565",
@@ -7492,7 +7492,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
-   "line": 432,
+   "line": 427,
    "decl": "linearIndependent_algHom_toLinearMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0CKL",
@@ -7500,7 +7500,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.LinearIndependent.Basic",
-   "line": 515,
+   "line": 512,
    "decl": "linearIndependent_monoidHom"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1138992",
@@ -7666,7 +7666,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IsSepClosed",
-   "line": 324,
+   "line": 322,
    "decl": "separableClosure.isGalois"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030K",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "26e7c1b6841bb3956480fe6c428a47a9c96c5b7f"}
+ "commit": "c2664506df11f2b7d41fcb9f020f5e4aa9a1a6de"}
