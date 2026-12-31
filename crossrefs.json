@@ -1,4 +1,4 @@
-{"generated": "2026-12-31T10:31:49Z",
+{"generated": "2026-12-31T17:12:49Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4744,7 +4744,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
-   "line": 843,
+   "line": 849,
    "decl": "LinearMap.BilinForm.apply_mul_apply_le_of_forall_zero_le"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q364089",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "c2664506df11f2b7d41fcb9f020f5e4aa9a1a6de"}
+ "commit": "a202af4ca1f4488cb66257ae5a6de97d5758dd35"}
