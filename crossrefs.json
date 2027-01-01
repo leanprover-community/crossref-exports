@@ -1,4 +1,4 @@
-{"generated": "2026-12-31T18:57:38Z",
+{"generated": "2027-01-01T20:10:18Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -626,7 +626,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 664,
+   "line": 665,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q9",
@@ -634,7 +634,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 641,
+   "line": 642,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType_of_weaklyQuasiFiniteAt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UH",
@@ -4475,7 +4475,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Henselian",
-   "line": 334,
+   "line": 335,
    "decl": "IsLocalRing.eq_of_eval_eq_zero_of_not_isUnit_sub"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00LW",
@@ -5765,7 +5765,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Polynomial.Basic",
-   "line": 73,
+   "line": 61,
    "decl": "Polynomial"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/18.9.E21",
@@ -7256,7 +7256,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic",
-   "line": 219,
+   "line": 220,
    "decl": "fg_adjoin_of_finite"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00IS",
@@ -7516,7 +7516,7 @@
      "db": "stacks",
      "comment": "without the generalization to arbitrary etale algebra"}],
    "module": "Mathlib.RingTheory.Smooth.IntegralClosure",
-   "line": 279,
+   "line": 282,
    "decl": "mem_adjoin_map_integralClosure_of_isStandardEtale"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004W",
@@ -7724,4 +7724,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 548,
    "decl": "trdeg_add_eq"}],
- "commit": "48d928c0bfc5042bf13dd5ed29abf95561aa840b"}
+ "commit": "8247eaa5c35c686a7427c378710e0c7bae85cff6"}
