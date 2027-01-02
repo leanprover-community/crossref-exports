@@ -20,12 +20,15 @@ The `#doc`/`#src` fragment (defaulting to `#doc`) mirrors mathlib4_docs' own
 `/find?pattern=…#doc` convention. The lookup resolves to a declaration name and hands
 off to [mathlib4_docs](https://leanprover-community.github.io/mathlib4_docs/)' own
 `/find` endpoint. When a single identifier is shared by several declarations (e.g.
-additive/multiplicative twins) a disambiguation page is shown instead.
+additive/multiplicative twins) a disambiguation page is shown instead. Declarations that
+formalize the negation of an entry (`"negated": true` in `crossrefs.json`) are only listed
+on that page, marked "negation of"; it is also shown if an entry has no other declarations.
 
 ## How it works
 
 [`scripts/build_site.py`](scripts/build_site.py) turns `crossrefs.json` into a compact
-`{db: {id: [decl, …]}}` index and assembles the static [`site/`](site/) into `_site/`.
+`{db: {id: [decl, …]}}` index (negated references are stored as
+`{"decl": decl, "negated": true}` instead of `decl`) and assembles the static [`site/`](site/) into `_site/`.
 Following [doc-gen4](https://github.com/leanprover/doc-gen4), the index is written with a
 `.bmp` extension so GitHub Pages serves it gzip-compressed (the body is still JSON), and
 the redirect happens client-side after fetching it.
